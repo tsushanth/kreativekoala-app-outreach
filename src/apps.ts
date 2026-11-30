@@ -16,6 +16,13 @@ export interface AppConfig {
   category: string;
   oneLiner: string;
   targeting: { queries: string[]; subreddits: string[] };
+  // Optional per-app rules, applied to every draft and lead of this app only.
+  // forbiddenTerms: regular-expression sources (case-insensitive); a draft that matches one is rejected and rewritten.
+  forbiddenTerms?: string[];
+  // forbiddenHint: the same rule in plain words, added to the drafting prompt so the model avoids it the first time.
+  forbiddenHint?: string;
+  // blockTlds: lead and recipient domains ending in one of these are never drafted (e.g. '.uk').
+  blockTlds?: string[];
 }
 
 let _apps: AppConfig[] | null = null;

@@ -30,9 +30,10 @@ claims, no first person singular, no caveats). One pitch per mailbox and per out
 - Logs / history:       `~/.kreativekoala-outreach/logs/`, `~/.kreativekoala-outreach/runs.jsonl` (stage counters per app per run)
 
 ## Apps left out of the loop
-`OUTREACH_EXCLUDE_APPS` (default `meetingmind,gaugemint`). MeetingMind's leads are consumed by its own daily sender
-(`com.mm.outreach.daily`, `~/mm_daily.py`), which sends without per-message approval, so this harness must not feed it.
-Gaugemint has its own batch and bounce guard. `OUTREACH_APPS=a,b` restricts a worker to some apps;
+`OUTREACH_EXCLUDE_APPS` (default `gaugemint`; Gaugemint has its own batch and bounce guard). MeetingMind joined the loop on
+2026-11-30 when its separate daily sender (`com.mm.outreach.daily`, `~/mm_daily.py`, which sent without per-message approval) was
+retired; its drafts wait in the owner's queue like every other app. Its per-app rules live in `apps.json`
+(`forbiddenTerms`, `blockTlds`). Import an old sender's skip list once with `tools/import-skip-domains.ts`. `OUTREACH_APPS=a,b` restricts a worker to some apps;
 `OUTREACH_WORKER=<n>` gives that worker its own lock so two workers can run side by side (at most 2 Claude calls at once).
 Apps run least-recently-run first (`~/.kreativekoala-outreach/last-run.json`).
 
