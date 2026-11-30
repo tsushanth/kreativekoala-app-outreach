@@ -87,6 +87,7 @@ export async function runAppDiscovery(db: Db, app: AppConfig, opts: AppRunOption
       const fake = { id: `dry-${c.domain}`, status: 'new', contact_email: null, contact_status: 'unknown', research: null, researched_at: null, fit: null, ...base } as LeadRow;
       index.add(fake);
       newLeads.push(fake);
+      summary.leadsNew++; // dry run: would-be new leads
       continue;
     }
     const { data: inserted, error } = await db.from('calldesk_outreach_leads').insert({
@@ -152,7 +153,10 @@ export async function runAppDiscovery(db: Db, app: AppConfig, opts: AppRunOption
   // separate, owner-approved step in calldesktech's queue (nothing here approves or sends).
   if (opts.draftLimit <= 0) return summary;
   const MAX_PENDING = Number(process.env.OUTREACH_MAX_PENDING_DRAFTS || 40);
-  const { count: pending } = await db.from('calldesk_outreach_messages').select('id', { count: 'exact', head: true }).eq('status', 'draft');
+  // Count only this harness's own pending drafts. It used to count every product's drafts: 4,214 mostly-Calldesk drafts sat
+  // above the ceiling (300), so draftLimit was 0 on every run and no app outreach draft was ever created again.
+  const { count: pending } = await db.from('calldesk_outreach_messages').select('id', { count: 'exact', head: true })
+    .eq('status', 'draft').like('product', 'kreativekoala:%').not('product', 'in', '(kreativekoala:onceshow,kreativekoala:gaugemint)');
   const draftLimit = Math.min(opts.draftLimit, Math.max(0, MAX_PENDING - (pending ?? 0)));
   if (draftLimit <= 0) return summary;
 

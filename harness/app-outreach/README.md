@@ -38,8 +38,8 @@ Apps run least-recently-run first (`~/.kreativekoala-outreach/last-run.json`).
 
 ## Limits
 per run per app: `OUTREACH_SEARCH_QUERIES_PER_APP` (max 6), `OUTREACH_ENRICH_LIMIT_PER_APP` (15), `OUTREACH_RESEARCH_LIMIT_PER_APP` (10),
-`OUTREACH_DRAFT_LIMIT_PER_APP` (10; 0 turns drafting off), shared `OUTREACH_MAX_PENDING_DRAFTS` (pending drafts across all
-products), `OUTREACH_DEADLINE_MIN` soft deadline per run. Skips under 400 MB free disk. A lead is never re-researched;
+`OUTREACH_DRAFT_LIMIT_PER_APP` (10; 0 turns drafting off), `OUTREACH_MAX_PENDING_DRAFTS` (pending drafts across the
+apps), `OUTREACH_DEADLINE_MIN` soft deadline per run. Skips under 400 MB free disk. A lead is never re-researched;
 low-fit leads are marked `dead`.
 
 ## Env (`~/.kreativekoala-outreach/env`, chmod 600)

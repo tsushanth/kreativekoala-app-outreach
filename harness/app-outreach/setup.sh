@@ -11,7 +11,14 @@ git pull -q --ff-only
 npm install --no-audit --no-fund --loglevel=error
 [ -f "$BASE/env" ] || { echo "missing $BASE/env (see README.md)"; exit 1; }
 chmod 600 "$BASE/env"
-sed "s|__HOME__|$HOME|g" harness/app-outreach/com.kreativekoala.app-outreach.plist.template > "$HOME/Library/LaunchAgents/$LABEL.plist"
-U=$(id -u); launchctl bootout gui/$U/$LABEL 2>/dev/null || true
-launchctl bootstrap gui/$U "$HOME/Library/LaunchAgents/$LABEL.plist"
-echo "installed and loaded $LABEL (hourly burst window; see README.md to switch to daily afterward)"
+U=$(id -u)
+# Two workers (one Claude call at a time each) splitting the apps; MeetingMind and Gaugemint stay out (see README.md).
+install_worker() { # label worker apps
+  sed -e "s|__HOME__|$HOME|g" -e "s|__LABEL__|$1|g" -e "s|__WORKER__|$2|g" -e "s|__APPS__|$3|g" harness/app-outreach/com.kreativekoala.app-outreach.plist.template > "$HOME/Library/LaunchAgents/$1.plist"
+  launchctl bootout gui/$U/$1 2>/dev/null || true
+  launchctl enable gui/$U/$1
+  launchctl bootstrap gui/$U "$HOME/Library/LaunchAgents/$1.plist"
+  echo "installed and loaded $1"
+}
+install_worker com.kreativekoala.app-outreach 1 voxkey,pixora,gymlog,simplyapply
+install_worker com.kreativekoala.app-outreach-b 2 scribeai,vibebuild,tidymail
