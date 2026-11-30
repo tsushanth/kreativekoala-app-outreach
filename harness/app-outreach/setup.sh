@@ -12,7 +12,7 @@ npm install --no-audit --no-fund --loglevel=error
 [ -f "$BASE/env" ] || { echo "missing $BASE/env (see README.md)"; exit 1; }
 chmod 600 "$BASE/env"
 U=$(id -u)
-# Two workers (one Claude call at a time each) splitting the apps; MeetingMind and Gaugemint stay out (see README.md).
+# Two workers (one Claude call at a time each) splitting the apps; Gaugemint stays out (see README.md).
 install_worker() { # label worker apps
   sed -e "s|__HOME__|$HOME|g" -e "s|__LABEL__|$1|g" -e "s|__WORKER__|$2|g" -e "s|__APPS__|$3|g" harness/app-outreach/com.kreativekoala.app-outreach.plist.template > "$HOME/Library/LaunchAgents/$1.plist"
   launchctl bootout gui/$U/$1 2>/dev/null || true
@@ -21,4 +21,4 @@ install_worker() { # label worker apps
   echo "installed and loaded $1"
 }
 install_worker com.kreativekoala.app-outreach 1 voxkey,pixora,gymlog,simplyapply
-install_worker com.kreativekoala.app-outreach-b 2 scribeai,vibebuild,tidymail
+install_worker com.kreativekoala.app-outreach-b 2 scribeai,vibebuild,tidymail,meetingmind

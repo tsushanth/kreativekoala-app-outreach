@@ -49,11 +49,11 @@ async function main(): Promise<number> {
   const db = createClient(process.env.SUPABASE_URL, process.env.SUPABASE_SERVICE_KEY, { auth: { persistSession: false } });
   const apps = loadApps();
   const only = process.env.OUTREACH_APP_KEY; // for testing one app at a time
-  // Apps left out of the continuous loop. meetingmind: its leads are consumed by the separate MeetingMind daily
-  // sender (com.mm.outreach.daily), which sends without per-message approval; this harness only produces drafts that
-  // wait for the owner, so it must not feed that sender. gaugemint: has its own batch and bounce guard.
+  // Apps left out of the continuous loop. gaugemint: has its own batch and bounce guard. meetingmind used to be left out
+  // because a separate daily sender (com.mm.outreach.daily) sent its mail without per-message approval; that sender is
+  // retired (2026-11-30), so MeetingMind drafts go to the owner's queue like every other app.
   // OUTREACH_EXCLUDE_APPS overrides the default (set it to an empty value to include everything).
-  const excluded = new Set((process.env.OUTREACH_EXCLUDE_APPS ?? 'meetingmind,gaugemint').split(',').map((x) => x.trim()).filter(Boolean));
+  const excluded = new Set((process.env.OUTREACH_EXCLUDE_APPS ?? 'gaugemint').split(',').map((x) => x.trim()).filter(Boolean));
   const included = (process.env.OUTREACH_APPS ?? '').split(',').map((x) => x.trim()).filter(Boolean); // optional worker subset
   // Least-recently-run first. The old fixed order (rotated once a day) let the first apps use the whole deadline every
   // run, so later apps starved; with a per-app timestamp every app gets its turn regardless of how long a run lasts.

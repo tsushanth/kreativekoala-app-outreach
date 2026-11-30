@@ -3,7 +3,7 @@ import type { AppConfig } from './apps';
 import { productFor } from './apps';
 import { findSearchCandidates } from './discovery';
 import { findContact } from './contactPages';
-import { isBlockedDomain, isRegionBlocked } from './region';
+import { isAppBlockedDomain, isBlockedDomain, isRegionBlocked } from './region';
 import { LeadIndex, type LeadKeyRow } from './dedupe';
 import { researchContact, type Dossier } from './research';
 import { draftPitchEmail } from './draft';
@@ -25,6 +25,7 @@ interface LeadRow extends LeadKeyRow {
   contact_email: string | null;
   contact_status: string | null;
   region_blocked: boolean;
+  replied_at?: string | null;
   description: string | null;
   location: string | null;
   research: Dossier | null;
@@ -81,7 +82,7 @@ export async function runAppDiscovery(db: Db, app: AppConfig, opts: AppRunOption
 
   for (const c of candidates) {
     if (index.find({ name: c.name, domain: c.domain })) continue; // already known for this app
-    const blocked = isRegionBlocked(c.location, c.name) || isBlockedDomain(c.domain);
+    const blocked = isRegionBlocked(c.location, c.name) || isBlockedDomain(c.domain) || isAppBlockedDomain(c.domain, app.blockTlds);
     const base = { company_name: c.name, domain: c.domain, location: c.location, description: c.blurb, region_blocked: blocked };
     if (opts.dryRun) {
       const fake = { id: `dry-${c.domain}`, status: 'new', contact_email: null, contact_status: 'unknown', research: null, researched_at: null, fit: null, ...base } as LeadRow;
@@ -189,6 +190,8 @@ export async function runAppDiscovery(db: Db, app: AppConfig, opts: AppRunOption
     if (made >= draftLimit || opts.shouldStop()) break;
     const email = (lead.contact_email ?? '').toLowerCase();
     if (!email || drafted.has(lead.id) || suppressed.has(email)) continue;
+    // A lead that already replied is a conversation, not a first pitch; per-app TLD restrictions apply to the recipient too.
+    if (lead.replied_at || isAppBlockedDomain(domainOf(email), app.blockTlds) || isAppBlockedDomain(lead.domain, app.blockTlds)) continue;
     if (emailed.has(email) || outlets.has(domainOf(email))) { summary.draftsSkippedDuplicate++; continue; }
     try {
       const draft = draftPitchEmail({ contactName: lead.company_name, domain: lead.domain, location: lead.location, description: lead.description, dossier: lead.research }, app);

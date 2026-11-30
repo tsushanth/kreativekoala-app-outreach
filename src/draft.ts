@@ -37,7 +37,7 @@ Rules:
 - Be positive and respectful about other apps and companies. Never compare unfavorably, never criticize, and do not name competing products.
 - Do not state or imply anything about the founders' employer, visa, immigration or personal circumstances.
 - No numbers about users, downloads, ratings, revenue or growth; no awards, rankings or quotes from anyone.
-- Do not say the product is unfinished, early or limited, and do not promise dates, discounts or promo codes.`;
+- Do not say the product is unfinished, early or limited, and do not promise dates, discounts or promo codes.${app.forbiddenHint ? `\n- Never say or imply: ${app.forbiddenHint}.` : ''}`;
 
 // Owner rule: sign "Sushanth" only. The legal entity name and postal address come from the footer the sender adds.
 export const SIGNATURE = 'Sushanth';
@@ -51,7 +51,7 @@ export function asciify(text: string): string {
 }
 
 // Mechanical checks every draft must pass before it is saved for the owner's review (the owner's standing outreach rules).
-export function draftProblems(draft: Draft, _app?: AppConfig): string[] {
+export function draftProblems(draft: Draft, app?: AppConfig): string[] {
   const text = `${draft.subject}\n${draft.body}`;
   const problems: string[] = [];
   if (/[^\x00-\x7f]/.test(text)) problems.push('non-ASCII character');
@@ -64,6 +64,9 @@ export function draftProblems(draft: Draft, _app?: AppConfig): string[] {
   if (/\b(award|awarded|best-in-class|#1|number one|trusted by|loved by|featured (in|by))\b/i.test(text)) problems.push('unbacked claim');
   if (/\b(not ready|coming soon|early access|beta)\b/i.test(text)) problems.push('volunteered caveat');
   if (/\{\{|\[\[|\bTODO\b|lorem|undefined|\bnull\b|\[(name|your)[^\]]*\]/i.test(text)) problems.push('placeholder text');
+  for (const term of app?.forbiddenTerms ?? []) {
+    if (new RegExp(term, 'i').test(text)) problems.push(`forbidden term for this app: ${term}`);
+  }
   if (!draft.subject.trim() || draft.subject.length > 120) problems.push('bad subject');
   const words = draft.body.split(/\s+/).filter(Boolean).length;
   if (words < 50 || words > 220) problems.push(`length ${words} words`);
