@@ -153,7 +153,7 @@
         "remote work productivity tools newsletter",
         "Otter Fireflies alternative meeting transcription app review",
         "best AI meeting note takers comparison blog",
-        "meeting recorder app Android iPhone review",
+        "meeting recorder app Android review",
         "AI meeting summary tools roundup newsletter",
         "remote work tools blog meeting notes transcription",
         "productivity YouTube channel AI meeting assistant review",
@@ -192,7 +192,7 @@
         "AI tools for indie hackers newsletter roundup",
         "prompt to app AI builder tech blog hands-on review",
         "citizen developer AI app generator blog review",
-        "best AI coding apps for Android and iOS review",
+        "best AI coding apps for Android review",
         "vibe coding YouTube creator reviews AI app builders",
         "AI app builder directory tool listing submit",
         "no-code community newsletter featuring new tools"
@@ -209,12 +209,11 @@
     "name": "TidyMail",
     "packageId": "com.kreativekoala.tidymail",
     "playUrl": "https://play.google.com/store/apps/details?id=com.kreativekoala.tidymail",
-    "appStoreUrl": "https://apps.apple.com/us/app/tidymail/id6756576490",
-    "category": "AI email app for iPhone and Android",
-    "oneLiner": "TidyMail is an AI email app for iPhone and Android that sorts your inbox into what needs a reply, what you are waiting on, and what is just FYI; on capable phones the sorting runs on the device, so your email stays private.",
+    "category": "AI email app for Android",
+    "oneLiner": "TidyMail is an AI email app for Android that sorts your inbox into what needs a reply, what you are waiting on, and what is just FYI; on capable phones the sorting runs on the device, so your email stays private.",
     "targeting": {
       "queries": [
-        "best email apps for iPhone review blog",
+        "best email apps for Android review blog",
         "best email apps for Android roundup",
         "AI email assistant apps review",
         "Superhuman alternative email app review",
@@ -232,7 +231,6 @@
       ],
       "subreddits": [
         "r/productivity",
-        "r/ios",
         "r/androidapps",
         "r/inboxzero"
       ]

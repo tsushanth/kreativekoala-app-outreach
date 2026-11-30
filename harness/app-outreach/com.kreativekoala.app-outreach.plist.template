@@ -2,19 +2,22 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-  <key>Label</key><string>com.kreativekoala.app-outreach</string>
+  <key>Label</key><string>__LABEL__</string>
   <key>ProgramArguments</key>
   <array>
     <string>/bin/bash</string>
-    <string>__HOME__/kreativekoala-outreach-harness/repo/harness/app-outreach/qualify_cycle.sh</string>
+    <string>__HOME__/kreativekoala-outreach-harness/repo/harness/app-outreach/run_cycle.sh</string>
   </array>
-  <!-- Daily run at 09:13, staggered off the other two mini harnesses' :47 runs.
-       The pipeline has switched from discovery to qualification: we already have
-       95,642 leads with emails and no dossier. The only work is fetching each
-       lead's homepage + one LLM call per lead. -->
-  <key>StartCalendarInterval</key>
-  <dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>13</integer></dict>
+  <!-- Continuous draft-only mode: launchd starts a new run 10 minutes after the last start, never two at once
+       (and run_cycle.sh has its own per-worker lock). To go back to once a day, replace StartInterval with
+       StartCalendarInterval. Each worker runs one Claude call at a time; two workers = at most 2 at once. -->
+  <key>StartInterval</key><integer>600</integer>
   <key>RunAtLoad</key><false/>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>OUTREACH_WORKER</key><string>__WORKER__</string>
+    <key>OUTREACH_APPS</key><string>__APPS__</string>
+  </dict>
   <key>StandardOutPath</key><string>__HOME__/.kreativekoala-outreach/logs/launchagent.log</string>
   <key>StandardErrorPath</key><string>__HOME__/.kreativekoala-outreach/logs/launchagent.log</string>
 </dict>
