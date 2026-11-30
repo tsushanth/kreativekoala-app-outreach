@@ -1,12 +1,13 @@
 #!/bin/bash
 # Launched by launchd. Wraps run.ts with a lock, kill switch, code update,
 # per-run log, log pruning and a notification on failure.
-# $HOME/.local/bin is where the `claude` CLI actually lives now; the old
-# $HOME/.claude-accounts/bin no longer exists. This harness is CLI-only
-# (src/llm.ts has no API-key fallback), so if `claude` is not on PATH every run
-# dies with "claude CLI failed to run" before it reaches the database. launchd
-# also starts with a minimal PATH, so it must be set here rather than inherited.
-export PATH="$HOME/.local/bin:$HOME/.claude-accounts/bin:/opt/homebrew/bin:/usr/bin:/bin"
+# `claude` must be the ~/.claude-accounts/bin wrapper: it unlocks the login keychain and fails over between the two
+# plan accounts. Calling ~/.local/bin/claude directly uses the default config, whose login has expired ("Failed to
+# authenticate: OAuth session expired"), so every search/research/draft call failed. Keep the wrapper FIRST on PATH.
+# launchd starts with a minimal PATH, so it must be set here rather than inherited.
+export PATH="$HOME/.claude-accounts/bin:$HOME/.local/bin:/opt/homebrew/bin:/usr/bin:/bin"
+# The mini's network black-holes IPv6 to Cloudflare; prefer IPv4 for node fetches under launchd.
+export NODE_OPTIONS="${NODE_OPTIONS:-} --dns-result-order=ipv4first"
 export HOME="${HOME:-/Users/$(id -un)}"
 set -uo pipefail
 
@@ -17,8 +18,8 @@ LOG="$BASE/logs/run_$(date +%Y%m%d_%H%M%S).log"
 
 [ -f "$BASE/STOP" ] && { echo "$(date) STOP file present, not running" >> "$BASE/logs/skipped.log"; exit 0; }
 
-# One lock per app when OUTREACH_APP_KEY is set, so different apps can run side by side (a full run still takes the shared lock).
-LOCK="$BASE/lock${OUTREACH_APP_KEY:+-$OUTREACH_APP_KEY}"
+# One lock per worker (OUTREACH_WORKER) or per app (OUTREACH_APP_KEY) so a few runs can go side by side; a run without either takes the shared lock.
+LOCK="$BASE/lock${OUTREACH_WORKER:+-w$OUTREACH_WORKER}${OUTREACH_APP_KEY:+-$OUTREACH_APP_KEY}"
 if ! mkdir "$LOCK" 2>/dev/null; then
   PID=$(cat "$LOCK/pid" 2>/dev/null || echo 0)
   if kill -0 "$PID" 2>/dev/null; then echo "$(date) previous run still active (pid $PID), skipping" >> "$BASE/logs/skipped.log"; exit 0; fi

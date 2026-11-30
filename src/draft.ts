@@ -31,13 +31,48 @@ Rules:
 - No hype words, no emojis, no exclamation marks.
 - Write in the first person plural ("we", "us", "our"). Never use "I", "me" or "my", and never introduce yourselves by name or title.
 - Do NOT write a sign-off or signature; one is added automatically.
-- Any sentence that asks something must end with a question mark.`;
+- Any sentence that asks something must end with a question mark.
+- Plain ASCII only: no em dashes, en dashes, curly quotes or ellipsis characters; use a plain hyphen or a full stop instead.
+- Never mention iOS, iPhone, iPad, the App Store or Apple; the product is only offered on the platform stated in the app facts.
+- Be positive and respectful about other apps and companies. Never compare unfavorably, never criticize, and do not name competing products.
+- Do not state or imply anything about the founders' employer, visa, immigration or personal circumstances.
+- No numbers about users, downloads, ratings, revenue or growth; no awards, rankings or quotes from anyone.
+- Do not say the product is unfinished, early or limited, and do not promise dates, discounts or promo codes.`;
 
-export const SIGNATURE = 'Sushanth & Deepika\nKreativeKoalaSolutions LLC';
+// Owner rule: sign "Sushanth" only. The legal entity name and postal address come from the footer the sender adds.
+export const SIGNATURE = 'Sushanth';
+
+const ASCII_MAP: Record<string, string> = {
+  '\u2014': ' - ', '\u2013': '-', '\u2018': "'", '\u2019': "'", '\u201a': "'", '\u201c': '"', '\u201d': '"', '\u201e': '"',
+  '\u2026': '...', '\u00a0': ' ', '\u2022': '-', '\u00b7': '-', '\u2192': '->', '\u200b': '', '\u00d7': 'x',
+};
+export function asciify(text: string): string {
+  return text.replace(/[^\x00-\x7f]/g, (c) => ASCII_MAP[c] ?? '').replace(/ {2,}/g, ' ').replace(/ - - /g, ' - ');
+}
+
+// Mechanical checks every draft must pass before it is saved for the owner's review (the owner's standing outreach rules).
+export function draftProblems(draft: Draft, _app?: AppConfig): string[] {
+  const text = `${draft.subject}\n${draft.body}`;
+  const problems: string[] = [];
+  if (/[^\x00-\x7f]/.test(text)) problems.push('non-ASCII character');
+  if (/\u2014|\u2013/.test(text) || /--/.test(draft.subject)) problems.push('dash');
+  if (/!/.test(text)) problems.push('exclamation mark');
+  if (/\b(ios|iphone|ipad|app store|apple|testflight)\b/i.test(text)) problems.push('mentions iOS/Apple');
+  if (/\b(h-?1b|visa|immigra\w*|sponsorship|green card)\b/i.test(text)) problems.push('immigration wording');
+  if (/\b(I|I'm|I've|I'd|I'll|my|me)\b/.test(draft.body)) problems.push('first person singular');
+  if (/\b\d[\d,.]*\s?(k|m|\+)?\s*(users|downloads|installs|reviews|ratings|customers|subscribers|stars)\b/i.test(text)) problems.push('numeric claim');
+  if (/\b(award|awarded|best-in-class|#1|number one|trusted by|loved by|featured (in|by))\b/i.test(text)) problems.push('unbacked claim');
+  if (/\b(not ready|coming soon|early access|beta)\b/i.test(text)) problems.push('volunteered caveat');
+  if (/\{\{|\[\[|\bTODO\b|lorem|undefined|\bnull\b|\[(name|your)[^\]]*\]/i.test(text)) problems.push('placeholder text');
+  if (!draft.subject.trim() || draft.subject.length > 120) problems.push('bad subject');
+  const words = draft.body.split(/\s+/).filter(Boolean).length;
+  if (words < 50 || words > 220) problems.push(`length ${words} words`);
+  return problems;
+}
 
 export function tidyBody(body: string): string {
   const lines = body.trim().split('\n');
-  const signoff = /^(best|regards|kind regards|thanks|thank you|cheers|sincerely|warmly|best regards)[,.]?$|^sushanth\b.*$|^deepika\b.*$|^(co-?)?founders?\b.*$|^kreative koala\s*$|^--+$/i;
+  const signoff = /^(best|regards|kind regards|thanks|thank you|cheers|sincerely|warmly|best regards)[,.]?$|^sushanth\b.*$|^deepika\b.*$|^(co-?)?founders?\b.*$|^kreative\s?koala.*$|^--+$/i;
   while (lines.length && (lines[lines.length - 1].trim() === '' || signoff.test(lines[lines.length - 1].trim()))) lines.pop();
   let b = lines.join('\n').trim();
   b = b.replace(/((?:Would|Could|Can|Are|Do|Is|Might)\b[^.?!\n]*)\.(\s*)$/gm, '$1?$2');
@@ -62,11 +97,21 @@ export function draftPitchEmail(input: DraftInput, app: AppConfig): Draft {
     .filter((l) => l !== '')
     .join('\n');
 
-  const text = cliComplete(
-    `${systemPrompt(app)}\n\n${userPrompt}\n\nReply with ONLY a JSON object {"subject": string, "body": string}. Body: plain text, 90-140 words, 2-3 short paragraphs, no greeting name guess if unsure (start with "Hi there," instead). No sign-off, no links beyond the app link, no footer. No markdown fences, no commentary.`,
-    { maxTurns: 2 },
-  );
-  const parsed = extractJson<Draft>(text, 'object');
-  if (!parsed || typeof parsed.subject !== 'string' || typeof parsed.body !== 'string') throw new Error('Draft reply was not valid JSON');
-  return { subject: parsed.subject.trim(), body: tidyBody(parsed.body) };
+  const ask = (extra: string) => {
+    const text = cliComplete(
+      `${systemPrompt(app)}\n\n${userPrompt}${extra}\n\nReply with ONLY a JSON object {"subject": string, "body": string}. Body: plain text, 90-140 words, 2-3 short paragraphs, no greeting name guess if unsure (start with "Hi there," instead). No sign-off, no links beyond the app link, no footer. No markdown fences, no commentary.`,
+      { maxTurns: 2 },
+    );
+    const parsed = extractJson<Draft>(text, 'object');
+    if (!parsed || typeof parsed.subject !== 'string' || typeof parsed.body !== 'string') throw new Error('Draft reply was not valid JSON');
+    return { subject: asciify(parsed.subject).trim(), body: tidyBody(asciify(parsed.body)) };
+  };
+  let draft = ask('');
+  let problems = draftProblems(draft, app);
+  if (problems.length) {
+    draft = ask(`\n\nYour previous draft was rejected for: ${problems.join(', ')}. Write a new draft that fixes all of these.`);
+    problems = draftProblems(draft, app);
+  }
+  if (problems.length) throw new Error(`draft rejected by checks: ${problems.join(', ')}`);
+  return draft;
 }

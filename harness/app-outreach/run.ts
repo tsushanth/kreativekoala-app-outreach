@@ -1,4 +1,4 @@
-import { appendFileSync, existsSync, mkdirSync } from 'fs';
+import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'fs';
 import { execSync } from 'child_process';
 import { homedir } from 'os';
 import { join } from 'path';
@@ -49,20 +49,19 @@ async function main(): Promise<number> {
   const db = createClient(process.env.SUPABASE_URL, process.env.SUPABASE_SERVICE_KEY, { auth: { persistSession: false } });
   const apps = loadApps();
   const only = process.env.OUTREACH_APP_KEY; // for testing one app at a time
-  // Each app's search/enrich/research/draft stages can take several minutes
-  // (LLM web-search calls with up to 5-minute timeouts, run sequentially per
-  // query), and the whole cycle is bounded by a single wall-clock deadline
-  // (default 45 min) rather than a per-app budget. Processing apps.json in
-  // its fixed array order meant apps later in the list (scribeai,
-  // meetingmind, vibebuild) were consistently starved: earlier apps
-  // (voxkey, pixora, gymlog, simplyapply) always ran first and regularly
-  // consumed the whole deadline, so the loop's `if (stop()) break;` guard
-  // (line 65) tripped before the later apps ever got a turn — every run,
-  // forever. Rotate the starting position by run/day so every app
-  // periodically gets to run first and no app is permanently starved.
-  const dayNumber = Math.floor(Date.now() / 86_400_000);
-  const rotated = apps.length ? apps.slice(dayNumber % apps.length).concat(apps.slice(0, dayNumber % apps.length)) : apps;
-  const targets = only ? rotated.filter((a) => a.key === only) : rotated;
+  // Apps left out of the continuous loop. meetingmind: its leads are consumed by the separate MeetingMind daily
+  // sender (com.mm.outreach.daily), which sends without per-message approval; this harness only produces drafts that
+  // wait for the owner, so it must not feed that sender. gaugemint: has its own batch and bounce guard.
+  // OUTREACH_EXCLUDE_APPS overrides the default (set it to an empty value to include everything).
+  const excluded = new Set((process.env.OUTREACH_EXCLUDE_APPS ?? 'meetingmind,gaugemint').split(',').map((x) => x.trim()).filter(Boolean));
+  const included = (process.env.OUTREACH_APPS ?? '').split(',').map((x) => x.trim()).filter(Boolean); // optional worker subset
+  // Least-recently-run first. The old fixed order (rotated once a day) let the first apps use the whole deadline every
+  // run, so later apps starved; with a per-app timestamp every app gets its turn regardless of how long a run lasts.
+  const lastRunPath = join(BASE, 'last-run.json');
+  let lastRun: Record<string, string> = {};
+  try { lastRun = JSON.parse(readFileSync(lastRunPath, 'utf8')); } catch { /* first run */ }
+  const pool = only ? apps.filter((a) => a.key === only) : apps.filter((a) => !excluded.has(a.key) && (!included.length || included.includes(a.key)));
+  const targets = [...pool].sort((x, y) => (lastRun[x.key] ?? '').localeCompare(lastRun[y.key] ?? ''));
 
   const opts = {
     searchQueriesPerDay: clamp(process.env.OUTREACH_SEARCH_QUERIES_PER_APP, 6, 3),
@@ -81,6 +80,13 @@ async function main(): Promise<number> {
       const summary = await runAppDiscovery(db, app, opts);
       results.push(summary);
       console.log(JSON.stringify(summary));
+      if (!dryRun) {
+        // Re-read so a second worker's updates (other apps) are not overwritten.
+        let latest: Record<string, string> = {};
+        try { latest = JSON.parse(readFileSync(lastRunPath, 'utf8')); } catch { /* none yet */ }
+        latest[app.key] = new Date().toISOString();
+        writeFileSync(lastRunPath, JSON.stringify(latest));
+      }
     } catch (error) {
       console.error(`app ${app.key} crashed:`, error);
       results.push({ app: app.key, crashed: true, error: error instanceof Error ? error.message : String(error) });

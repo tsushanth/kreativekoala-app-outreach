@@ -12,9 +12,10 @@ export interface ContactResult {
 }
 
 const EMAIL_RE = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/g;
-const JUNK_LOCALPARTS = ['noreply', 'no-reply', 'donotreply', 'privacy', 'abuse', 'postmaster', 'webmaster', 'unsubscribe', 'legal', 'careers', 'jobs', 'press'];
+// 'press' is not junk here: for media outreach press@ / editor@ / tips@ are the intended inboxes.
+const JUNK_LOCALPARTS = ['noreply', 'no-reply', 'donotreply', 'privacy', 'abuse', 'postmaster', 'webmaster', 'unsubscribe', 'legal', 'careers', 'jobs'];
 const JUNK_DOMAINS = ['example.com', 'sentry.io', 'wixpress.com', 'godaddy.com', 'domain.com', 'email.com', 'yourdomain.com'];
-const PREFERRED = ['partners', 'partnership', 'hello', 'hi', 'contact', 'info', 'sales', 'team', 'support'];
+const PREFERRED = ['press', 'editor', 'editors', 'editorial', 'submissions', 'submit', 'tips', 'partners', 'partnership', 'partnerships', 'advertise', 'hello', 'hi', 'contact', 'info', 'team', 'support', 'sales'];
 const IMAGE_EXT = /\.(png|jpe?g|gif|svg|webp|avif)$/i;
 
 function disallowedPaths(robots: string): string[] {
@@ -33,8 +34,37 @@ function disallowedPaths(robots: string): string[] {
   return out;
 }
 
+// Cloudflare "email protection" hides addresses as data-cfemail="<hex>" (first byte is the XOR key) or in
+// /cdn-cgi/l/email-protection#<hex> links; the page shows "[email protected]" instead of the address.
+export function decodeCfEmail(hex: string): string | null {
+  if (!/^[0-9a-f]{4,}$/i.test(hex) || hex.length % 2) return null;
+  const key = parseInt(hex.slice(0, 2), 16);
+  let out = '';
+  for (let i = 2; i < hex.length; i += 2) out += String.fromCharCode(parseInt(hex.slice(i, i + 2), 16) ^ key);
+  return /^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(out) ? out : null;
+}
+
+function withCfEmails(html: string): string {
+  const found: string[] = [];
+  for (const m of html.matchAll(/data-cfemail="([0-9a-f]+)"|email-protection#([0-9a-f]+)/gi)) {
+    const email = decodeCfEmail(m[1] || m[2]);
+    if (email) found.push(email);
+  }
+  return found.length ? `${html}\n${found.join(' ')}` : html;
+}
+
+// The address host counts as "the site's own" when it is the site's domain or a parent/sub domain of it
+// (blog.example.com listing hello@example.com). Third-party addresses (gmail, a PR agency) never count.
+const SHARED_PLATFORMS = new Set(['medium.com', 'substack.com', 'wordpress.com', 'blogspot.com', 'beehiiv.com', 'ghost.io', 'tumblr.com', 'github.io', 'wixsite.com', 'netlify.app', 'vercel.app', 'carrd.co', 'notion.site', 'weebly.com', 'squarespace.com']);
+export function isOwnHost(host: string, domain: string): boolean {
+  const h = host.replace(/^www\./, '');
+  const d = domain.replace(/^www\./, '');
+  if (h === d || h.endsWith(`.${d}`)) return true;
+  return d.endsWith(`.${h}`) && !SHARED_PLATFORMS.has(h);
+}
+
 export function extractEmails(html: string, domain: string): string[] {
-  const decoded = html.replace(/&#64;|&commat;|\[at\]|\(at\)/gi, '@');
+  const decoded = withCfEmails(html).replace(/&#64;|&commat;|\[at\]|\(at\)/gi, '@');
   const found = new Set<string>();
   for (const m of decoded.match(EMAIL_RE) || []) {
     const email = m.toLowerCase().replace(/^mailto:/, '');
@@ -45,7 +75,7 @@ export function extractEmails(html: string, domain: string): string[] {
     found.add(email);
   }
   // Only accept addresses on the agency's own domain, never a third party's.
-  return [...found].filter((e) => e.split('@')[1].replace(/^www\./, '') === domain);
+  return [...found].filter((e) => isOwnHost(e.split('@')[1], domain));
 }
 
 export function pickBest(emails: string[]): string | null {
@@ -64,7 +94,7 @@ export async function findContact(domain: string): Promise<ContactResult> {
   const allowed = (path: string) => !blocked.some((b) => b === '/' || path.startsWith(b));
 
   let sawForm = false;
-  for (const path of ['/contact', '/contact-us', '/about', '/']) {
+  for (const path of ['/contact', '/contact-us', '/about', '/about-us', '/write-for-us', '/advertise', '/submit', '/press', '/']) {
     if (!allowed(path)) continue;
     const url = `${base}${path}`;
     const res = await politeFetchText(url);
