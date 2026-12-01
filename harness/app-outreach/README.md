@@ -45,3 +45,7 @@ low-fit leads are marked `dead`.
 
 ## Env (`~/.kreativekoala-outreach/env`, chmod 600)
 `SUPABASE_URL`, `SUPABASE_SERVICE_KEY`, plus the `OUTREACH_*` limits above.
+
+## Template draft mode (DRAFT_MODE=template, default off)
+
+With `DRAFT_MODE=template` the model writes only the subject and ONE sentence ("We noticed ...") that restates the verified fact from the recipient's own site. The body is fixed text: the app's `oneLiner` from `apps.json`, a bare link line (`Android: <Play link>` or `Web app: <site>`), an ask and an offer in wording that was already approved and sent, and the "Sushanth" signature (`src/templateDraft.ts`). The calldesktech auto approval mode accepts exactly these sentences; a free-form paraphrase of the product is blocked by its claims allow-list. Keep each `oneLiner` free of claims you cannot prove: the 12-01 review removed "on-device" (Pixora), "your email stays private" (TidyMail) and "note-taking" (Scribe AI, now a YouTube, lecture and PDF summarizer).
