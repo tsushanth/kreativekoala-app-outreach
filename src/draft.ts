@@ -2,6 +2,7 @@ import { cliComplete, extractJson } from './llm';
 import type { AppConfig } from './apps';
 import { publicName, publicUrl, platformNoun, platformFact } from './apps';
 import type { Dossier } from './research';
+import { draftTemplatedEmail } from './templateDraft';
 
 // Drafts a short first-touch pitch email to a press/reviewer/community contact
 // about one app. Facts the model may state come only from the app's own
@@ -83,6 +84,8 @@ export function tidyBody(body: string): string {
 }
 
 export function draftPitchEmail(input: DraftInput, app: AppConfig): Draft {
+  // DRAFT_MODE=template: the model writes only the subject and one sourced sentence about the recipient; the product text is fixed (see templateDraft.ts).
+  if (process.env.DRAFT_MODE === 'template') return draftTemplatedEmail(input, app);
   const userPrompt = [
     `Recipient: ${input.contactName}${input.domain ? ` (${input.domain})` : ''}`,
     input.location ? `Location: ${input.location}` : '',

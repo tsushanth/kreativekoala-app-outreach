@@ -36,8 +36,8 @@
     "name": "Pixora",
     "packageId": "com.kreativekoala.pixora",
     "playUrl": "https://play.google.com/store/apps/details?id=com.kreativekoala.pixora",
-    "category": "AI photo/image editing",
-    "oneLiner": "Pixora is an AI photo editing app for Android — on-device and AI-assisted edits without a subscription-only workflow.",
+    "category": "cloud photo backup and cleaner",
+    "oneLiner": "Pixora is a cloud photo backup and cleaner app for Android.",
     "targeting": {
       "queries": [
         "Android photo editing app review blog",
@@ -112,8 +112,8 @@
     "name": "Scribe AI",
     "packageId": "com.kreativekoala.scribeai",
     "playUrl": "https://play.google.com/store/apps/details?id=com.kreativekoala.scribeai",
-    "category": "AI note-taking",
-    "oneLiner": "Scribe AI is an AI note-taking app for Android for capturing and organizing notes quickly.",
+    "category": "YouTube, lecture and PDF summarizer",
+    "oneLiner": "Scribe AI is an Android app that summarizes YouTube videos, lectures and PDFs.",
     "targeting": {
       "queries": [
         "AI note taking app review blog",
@@ -277,7 +277,7 @@
     "packageId": "com.kreativekoala.tidymail",
     "playUrl": "https://play.google.com/store/apps/details?id=com.kreativekoala.tidymail",
     "category": "AI email app for Android",
-    "oneLiner": "TidyMail is an AI email app for Android that sorts your inbox into what needs a reply, what you are waiting on, and what is just FYI; on capable phones the sorting runs on the device, so your email stays private.",
+    "oneLiner": "TidyMail is an AI email app for Android that sorts your inbox into what needs a reply, what you are waiting on, and what is just FYI.",
     "targeting": {
       "queries": [
         "best email apps for Android review blog",
