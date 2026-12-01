@@ -157,7 +157,9 @@ export async function runAppDiscovery(db: Db, app: AppConfig, opts: AppRunOption
   // Count only this harness's own pending drafts. It used to count every product's drafts: 4,214 mostly-Calldesk drafts sat
   // above the ceiling (300), so draftLimit was 0 on every run and no app outreach draft was ever created again.
   const { count: pending } = await db.from('calldesk_outreach_messages').select('id', { count: 'exact', head: true })
-    .eq('status', 'draft').like('product', 'kreativekoala:%').not('product', 'in', '(kreativekoala:onceshow,kreativekoala:gaugemint)');
+    .eq('status', 'draft').is('error', null).like('product', 'kreativekoala:%').not('product', 'in', '(kreativekoala:onceshow,kreativekoala:gaugemint)');
+  // `error is null`: in calldesktech's auto approval mode a draft the automatic checks refuse stays a draft with an "auto-blocked: ..." note and is never sent;
+  // those must not count as waiting for a decision, or 200 refused drafts (the 2026-12-01 state) stop every lane from drafting anything new.
   const draftLimit = Math.min(opts.draftLimit, Math.max(0, MAX_PENDING - (pending ?? 0)));
   if (draftLimit <= 0) return summary;
 
