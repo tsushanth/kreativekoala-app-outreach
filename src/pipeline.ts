@@ -7,6 +7,7 @@ import { isAppBlockedDomain, isBlockedDomain, isRegionBlocked } from './region';
 import { LeadIndex, type LeadKeyRow } from './dedupe';
 import { researchContact, type Dossier } from './research';
 import { draftPitchEmail } from './draft';
+import { readAll } from './readAll';
 
 // One app's discovery pass, writing into calldesktech's shared outreach tables
 // (product = 'kreativekoala:<key>'). Mirrors calldesktech's discovery pipeline
@@ -175,15 +176,17 @@ export async function runAppDiscovery(db: Db, app: AppConfig, opts: AppRunOption
   // One pitch per mailbox and per outlet across ALL apps (8 apps would otherwise email the same blogger 8 times):
   // skip an address or domain that already has a draft or approved message, was contacted in the last 60 days, or failed.
   const since = new Date(Date.now() - 60 * 86_400_000).toISOString();
-  const { data: msgs } = await db.from('calldesk_outreach_messages').select('lead_id,to_email,status,sent_at,product').like('product', 'kreativekoala:%');
+  // Both lists are read to the end; a failed read throws, so nothing is drafted against part of a list.
+  const msgs = await readAll<{ id: string; lead_id: string; to_email: string; status: string; sent_at: string | null; product: string }>(
+    db, 'calldesk_outreach_messages', 'id,lead_id,to_email,status,sent_at,product', 'id', (q) => q.like('product', 'kreativekoala:%'));
   const blockedStatus = (m: { status: string; sent_at: string | null }) =>
     m.status === 'draft' || m.status === 'approved' || m.status === 'failed' || (m.status === 'sent' && (m.sent_at ?? '') >= since);
-  const drafted = new Set((msgs ?? []).filter((m) => m.product === product && m.status !== 'rejected').map((m) => m.lead_id as string));
-  const emailed = new Set((msgs ?? []).filter(blockedStatus).map((m) => String(m.to_email).toLowerCase()));
+  const drafted = new Set(msgs.filter((m) => m.product === product && m.status !== 'rejected').map((m) => m.lead_id as string));
+  const emailed = new Set(msgs.filter(blockedStatus).map((m) => String(m.to_email).toLowerCase()));
   const domainOf = (e: string) => e.split('@')[1] ?? '';
   const outlets = new Set([...emailed].map(domainOf));
-  const { data: sup } = await db.from('calldesk_outreach_suppressions').select('email');
-  const suppressed = new Set((sup ?? []).map((s) => String(s.email).toLowerCase()));
+  const sup = await readAll<{ email: string }>(db, 'calldesk_outreach_suppressions', 'email', 'email');
+  const suppressed = new Set(sup.map((s) => String(s.email).toLowerCase()));
   summary.draftsSkippedDuplicate = 0;
   summary.draftsRejected = 0;
 
