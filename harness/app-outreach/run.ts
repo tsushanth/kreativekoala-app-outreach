@@ -5,6 +5,7 @@ import { join } from 'path';
 import { createClient } from '@supabase/supabase-js';
 import { loadApps } from '../../src/apps';
 import { runAppDiscovery } from '../../src/pipeline';
+import { pruneTranscripts } from '../../src/pruneTranscripts';
 
 // One bounded discovery pass across ALL configured apps (apps.json), invoked
 // by launchd. Loops every app so quota is spent broadly across the whole
@@ -38,6 +39,13 @@ async function main(): Promise<number> {
   mkdirSync(BASE, { recursive: true });
   const stamp = new Date().toISOString();
   if (existsSync(STOP)) { console.log(`[${stamp}] STOP file present, not running`); return 0; }
+  if (!dryRun) {
+    // Before the disk check, so a full disk can recover. Never a reason to fail the run.
+    try {
+      const { sessions, bytes } = pruneTranscripts();
+      if (sessions) console.log(`[${stamp}] deleted ${sessions} old Claude transcripts (${Math.round(bytes / 1e6)} MB)`);
+    } catch (error) { console.error('transcript cleanup failed:', error); }
+  }
   const free = freeMb();
   if (free < MIN_FREE_MB) { console.error(`[${stamp}] only ${free} MB free (< ${MIN_FREE_MB}), skipping run`); return 2; }
   if (!process.env.SUPABASE_URL || !process.env.SUPABASE_SERVICE_KEY) { console.error('SUPABASE_URL / SUPABASE_SERVICE_KEY not set'); return 2; }

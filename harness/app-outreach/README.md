@@ -28,6 +28,8 @@ claims, no first person singular, no caveats). One pitch per mailbox and per out
 - Funnel report (read only): `set -a; . ~/.kreativekoala-outreach/env; set +a; node_modules/.bin/tsx tools/report.ts`
 - Tests: `npm test`
 - Logs / history:       `~/.kreativekoala-outreach/logs/`, `~/.kreativekoala-outreach/runs.jsonl` (stage counters per app per run)
+- Claude transcripts:   not saved (`--no-session-persistence`). Each run also deletes this harness's own headless transcripts
+  untouched for 3 days (`src/pruneTranscripts.ts`). To debug one call with a transcript, run `claude -p` by hand from another folder.
 
 ## Apps left out of the loop
 `OUTREACH_EXCLUDE_APPS` (default `gaugemint`; Gaugemint has its own batch and bounce guard). MeetingMind joined the loop on
