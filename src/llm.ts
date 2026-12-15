@@ -9,12 +9,15 @@ import { spawnSync } from 'child_process';
 // child's environment so a stray ANTHROPIC_*/OPENROUTER_* variable cannot switch it to paid API use.
 // `claude` must be the ~/.claude-accounts/bin wrapper (it fails over between the two plan accounts).
 
+// --no-session-persistence: every call is a one-off that nothing resumes or reads back. Without it Claude Code saved a
+// ~0.3 MB transcript per call, about 900 MB a day, which filled the mini's disk (Dec 2026).
+
 const SCRUB_ENV = ['ANTHROPIC_API_KEY', 'ANTHROPIC_AUTH_TOKEN', 'ANTHROPIC_BASE_URL', 'CLAUDE_CODE_USE_BEDROCK', 'CLAUDE_CODE_USE_VERTEX', 'OPENROUTER_API_KEY'];
 
 export interface CliCompleteOpts { tools?: string; maxTurns?: number; timeoutMs?: number }
 
 function runClaudeOnce(prompt: string, opts: CliCompleteOpts): { out: string; err: string; status: number | null; spawnError?: string } {
-  const args = ['-p', '--output-format', 'text', '--model', process.env.OUTREACH_CLAUDE_MODEL || 'sonnet', '--max-turns', String(opts.maxTurns ?? 3)];
+  const args = ['-p', '--no-session-persistence', '--output-format', 'text', '--model', process.env.OUTREACH_CLAUDE_MODEL || 'sonnet', '--max-turns', String(opts.maxTurns ?? 3)];
   args.push('--allowedTools', opts.tools ?? 'WebSearch');
   const env = { ...process.env };
   for (const k of SCRUB_ENV) delete env[k];
@@ -112,7 +115,7 @@ export async function apiComplete(prompt: string, opts: ApiCompleteOpts = {}): P
 // API key is temporarily missing.
 function cliCompleteFallback(prompt: string, opts: ApiCompleteOpts = {}): string {
   const { spawnSync } = require('child_process');
-  const args = ['-p', '--output-format', 'text', '--model', DEFAULT_MODEL];
+  const args = ['-p', '--no-session-persistence', '--output-format', 'text', '--model', DEFAULT_MODEL];
   args.push('--allowedTools', 'WebSearch');
 
   const result = spawnSync(process.env.CLAUDE_BIN || 'claude', args, {
