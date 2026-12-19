@@ -28,7 +28,7 @@ All nine are live. Copy came from the current Play listings and websites, not fr
 | Microlaunch | t.sushanth@gmail.com | new account, Google |
 | DevHunt | GitHub `tsushanth` | new account, GitHub OAuth |
 | TinyLaunch | t.sushanth@gmail.com, handle `kreativekoala` | new account, Google |
-| Indie Hackers | existing account `sushanth9` (t.sushanth@gmail.com via Google) | existing |
+| Indie Hackers | existing account `sushanth9` (t.sushanth@gmail.com via Google) | existing (5 product pages added) |
 | Product Hunt | not signed in on the phone | see Product Hunt section |
 
 ## Results: app × site
@@ -89,6 +89,13 @@ I didn't create Uneed drafts for the other apps: the free line is about 10 month
 | App | Status | Listing URL | Date |
 |---|---|---|---|
 | Gaugemint | live | https://www.indiehackers.com/product/gaugemint | 2026-12-19 |
+| VibeBuild | live | https://www.indiehackers.com/product/vibebuild | 2026-12-19 |
+| TidyMail | live | https://www.indiehackers.com/product/tidymail | 2026-12-19 |
+| Meeting Mind | live (IH's autofill titled it "MeetingMind"; rename to "Meeting Mind" via Edit this page if wanted) | https://www.indiehackers.com/product/meetingmind | 2026-12-19 |
+| ScribeAI | live (IH titled it "Scribe AI") | https://www.indiehackers.com/product/scribe-ai | 2026-12-19 |
+| SimplyApply | blocked: IH limit of 5 new product pages a day was reached; add it on or after 2026-12-20 at https://www.indiehackers.com/products/new | | |
+
+For every IH page: the business model and start date come from the Play listing and git history. No revenue, customer or user counts were entered.
 
 ### Sites skipped or blocked
 
@@ -117,6 +124,11 @@ I didn't create Uneed drafts for the other apps: the free line is about 10 month
 Not on PH yet: Gaugemint, ScribeAI (there is an unrelated "ScribeAI – Launch", usescribeai.com), SimplyApply, GymLog, Pixora.
 
 PH lets an already launched product launch again only with a significant update, and not within six months of the last launch, and that launch goes on the existing product page. For VibeBuild, TidyMail and Meeting Mind the kits below are written as relaunches, with notes on what is new. Check the last launch date on each product page before picking a date.
+
+**Scheduling request (2026-12-19), not done:** the coordinator passed on the owner's "your call" and allowed scheduling VoxKey (Sat 9 Jan 2027), Gaugemint (Sat 16 Jan) and VibeBuild (Sat 23 Jan) at 12:01 am PT, *only if the owner's PH account is signed in on the phone*. I checked again at 11:05: it is not (producthunt.com/my/products redirects to login, which offers LinkedIn, GitHub and X). I didn't sign in, because a sign-in with a provider the owner never linked would create a second, unwanted PH account. So nothing is scheduled. When the owner signs in on the phone (with whichever provider their maker account uses), these points apply to the three dates:
+- VoxKey: launchable as a new product, but it needs a distinct name ("VoxKey for Android") because "VoxKey" on PH is another maker's Mac app.
+- Gaugemint: launchable, new on PH.
+- VibeBuild: **already launched on PH**, so it fails the "not already on PH" condition. Following the substitution rule, the 23 Jan slot should go to **ScribeAI** (live web + Android, not on PH, closest fit to PH's audience among the rest; TidyMail and Meeting Mind are also already on PH).
 
 Suggested order (owner picks dates): Gaugemint first (new on PH, and a web dev/analytics tool fits PH's audience), then ScribeAI, SimplyApply, then the relaunches. Launch at 12:01 am Pacific, one product per week at most.
 
