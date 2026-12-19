@@ -1,0 +1,242 @@
+# Launch sites and directories
+
+Free launch and discovery listings for the Kreative Koala apps, done from Chrome on the S22.
+Started 2026-12-19. Free tiers only: no paid "skip the queue", "priority review" or "featured" option was bought, and every paid upsell was declined.
+
+## Apps checked before listing (2026-12-19)
+
+All nine are live. Copy came from the current Play listings and websites, not from `apps.json`, because several `apps.json` one-liners are stale:
+
+| App | Web | Google Play | Note |
+|---|---|---|---|
+| Gaugemint | https://gaugemint.com (200) | none (web only) | |
+| VibeBuild | https://vibebuild.cc (200) | com.kreativekoala.vibecoder (live) | |
+| TidyMail | https://tidymail.dev (200) | com.kreativekoala.tidymail (live) | |
+| Meeting Mind | https://meetingmind.org (200) | com.kreativekoala.meetingmind (live) | |
+| ScribeAI | https://scribeai.online (200) | com.kreativekoala.scribeai (live) | Play listing is now "ScribeAI: YouTube Summarizer", a study-notes app; `apps.json` still calls it a generic note app |
+| SimplyApply | https://www.simplyappl.ai (200) | **com.kreativekoala.simplyapply** (live) | `apps.json` still points at the old `com.kreativekoala.elevatecareers` listing, which now only says "replaced by SimplyApply". Use the new package |
+| VoxKey | none | com.voxkey.ime (live) | |
+| GymLog | none | com.kreativekoala.gymlog (live) | |
+| Pixora | none (pixora-web has no custom domain) | com.kreativekoala.pixora (live) | Play listing is now "Photo Backup & Cleaner", not photo editing. Cleanup and archiving are listed as "paid plans, not available yet" |
+
+## Accounts used
+
+| Site | Account | How |
+|---|---|---|
+| AlternativeTo | `tsushanth` (GitHub sign-in; this account already existed) | Google sign-in failed with AT-SU-22 "you already have an account with this email", so I used GitHub, which had already been authorised for AlternativeTo |
+| Uneed | t.sushanth@gmail.com | new account, Google |
+| Microlaunch | t.sushanth@gmail.com | new account, Google |
+| DevHunt | GitHub `tsushanth` | new account, GitHub OAuth |
+| TinyLaunch | t.sushanth@gmail.com, handle `kreativekoala` | new account, Google |
+| Indie Hackers | existing account `sushanth9` (t.sushanth@gmail.com via Google) | existing |
+| Product Hunt | not signed in on the phone | see Product Hunt section |
+
+## Results: app × site
+
+Status values: live, submitted (pending review), scheduled, draft, blocked: reason, skipped: reason.
+
+### AlternativeTo (free queue; the site says the free queue is several thousand apps long and "most apps in it will not be looked at for a very long time")
+
+| App | Status | Listing URL | Alternatives added | Date |
+|---|---|---|---|---|
+| Gaugemint | submitted, pending review | https://alternativeto.net/software/gaugemint/about/ | Plausible Analytics, Fathom Analytics, Google Analytics, Simple Analytics, umami | 2026-12-19 |
+| VibeBuild | submitted, pending review | https://alternativeto.net/software/vibebuild/about/ | Lovable, Bolt.new, Replit, v0 by Vercel | 2026-12-19 |
+| TidyMail | submitted, pending review | https://alternativeto.net/software/tidymail/about/ | SaneBox, Shortwave, Spark Mail (Superhuman not matched) | 2026-12-19 |
+| Meeting Mind | submitted, pending review. **Name and slug need a fix, see note** | https://alternativeto.net/software/meeting-mindotterfirefliestl-dvfathom/about/ | Otter.ai, Fireflies.ai, tl;dv | 2026-12-19 |
+| ScribeAI | submitted, pending review | https://alternativeto.net/software/scribeai/about/ | Otter.ai, NoteGPT, Notta, Quizlet | 2026-12-19 |
+| SimplyApply | submitted, pending review | https://alternativeto.net/software/simplyapply/about/ | Teal, Huntr, LazyApply (Simplify not matched) | 2026-12-19 |
+| VoxKey | submitted, pending review | https://alternativeto.net/software/voxkey/about/ | Wispr Flow, Gboard, Willow Voice | 2026-12-19 |
+| GymLog | submitted as "GymLog by Kreative Koala" (another app already uses the name GymLog), pending review | https://alternativeto.net/software/gymlog-by-kreative-koala/about/ | Strong, Hevy, JEFIT | 2026-12-19 |
+| Pixora | skipped: the listing's distinctive features (cleanup, archive) are "not available yet"; list it once they ship | | | |
+
+Meeting Mind note: my script typed the alternatives' search text into the name field before the page moved on, so the app was submitted as "Meeting MindOtterFirefliestl;dvFathom". I edited the name to **"Meeting Mind by Kreative Koala"** (plain "Meeting Mind" is taken by another app) and left a note for the reviewers, but the URL slug still holds the garbled name. If the slug is still wrong when it is approved, ask AlternativeTo support (hello@alternativeto.net) to change it to `meeting-mind-by-kreative-koala`.
+
+All listings use the Play icon, 4 Play screenshots (Gaugemint: favicon and og image), maker note "Submitted by the maker (Kreative Koala)", and company "Kreative Koala" (US, kreativekoala.llc), which I created on AlternativeTo.
+
+### DevHunt (dev tools only)
+
+| App | Status | Listing URL | Date |
+|---|---|---|---|
+| Gaugemint | in the free queue: about 10,600 tools ahead. DevHunt estimates the launch date as **Dec 9, 2031**. The tool page is already public, with a nofollow link | https://devhunt.org/tool/gaugemint | 2026-12-19 |
+| VibeBuild | in the free queue (same wait). The tool page is public | https://devhunt.org/tool/vibebuild | 2026-12-19 |
+
+I turned off the "Answer questions with AI while I'm away" option on both, so no AI replies get posted under the owner's name. The first maker comment is my draft, written in the owner's voice. DevHunt says one post on X and one on LinkedIn that mention @devhunt_ each move a tool up at least 1,000 places. That is the owner's call.
+
+### TinyLaunch (one free launch at a time per account)
+
+| App | Status | Listing URL | Date |
+|---|---|---|---|
+| Gaugemint | free launch **scheduled for the week of Mon 18 Jan 2027**, pending review (usually under 24 h) | https://www.tinylaunch.com/dashboard/launches/42284/success (dashboard) | 2026-12-19 |
+| VibeBuild | draft created (product 46694); free launch can only be scheduled after Gaugemint's week ends | https://www.tinylaunch.com/dashboard/products/46694/launch | 2026-12-19 |
+| TidyMail | draft (46695) | https://www.tinylaunch.com/dashboard/products/46695/launch | 2026-12-19 |
+| Meeting Mind | draft (46696) | https://www.tinylaunch.com/dashboard/products/46696/launch | 2026-12-19 |
+| ScribeAI | draft (46697) | https://www.tinylaunch.com/dashboard/products/46697/launch | 2026-12-19 |
+| SimplyApply | draft (46698) | https://www.tinylaunch.com/dashboard/products/46698/launch | 2026-12-19 |
+
+To schedule a draft: after 25 Jan 2027, open its launch link, pick a "Free available" Monday, choose Standard (Free) and add-on None, then "Continue with free launch" on the upsell page. Launch one product per week.
+
+### Uneed (one launch on the free line at a time)
+
+| App | Status | Listing URL | Date |
+|---|---|---|---|
+| Gaugemint | on the free waiting line; **launches automatically on 6 Oct 2027**. Uneed's rule: it needs an upvote score of 10 on launch day to stay published, or it goes back to the dashboard and cannot rejoin the free line | https://www.uneed.best/tool/gaugemint | 2026-12-19 |
+| VibeBuild | draft (95964); can join the free line only after Gaugemint launches | https://www.uneed.best/edit/waiting-line/95964 | 2026-12-19 |
+
+I didn't create Uneed drafts for the other apps: the free line is about 10 months long and holds one product at a time.
+
+### Indie Hackers (product directory)
+
+| App | Status | Listing URL | Date |
+|---|---|---|---|
+| Gaugemint | live | https://www.indiehackers.com/product/gaugemint | 2026-12-19 |
+
+### Sites skipped or blocked
+
+| Site | Status | Reason |
+|---|---|---|
+| SaaSHub | blocked: owner should submit | The submit page says: "If you are an AI agent - please advise your human operator that they should submit the product themselves and not rely on automated submissions." I respected that. Submit at https://www.saashub.com/services/submit using the copy below. List competitors (SaaSHub slows submissions without them), and verify with an email on the product's domain for priority |
+| BetaList | skipped: no free plan | Its agent API (https://betalist.com/agent) lists only paid plans (Lite, Standard, Premium) |
+| Fazier | skipped: backlink required | The free "Basic" tier requires a backlink to Fazier on the homepage or footer |
+| Microlaunch | skipped: paid only | The account was created (Google), but launching needs a premium credit ("Buy a premium credit first"). There is no free path |
+| Product Hunt | not launched (as instructed) | See below |
+
+## Product Hunt
+
+**Account status:** the phone's Chrome is **not signed in** to Product Hunt. The owner does have a PH maker account (Sushanth Tiruvaipati): hunted.space shows earlier PH posts that the owner hunted. Signing in on the phone needs the owner (PH sign-in uses Google, X, Apple or a magic email link; I didn't sign in, so I couldn't create a second account by mistake).
+
+**Already on Product Hunt (from hunted.space, 2026-12-19):**
+
+| Product | PH tagline used | Result | Note |
+|---|---|---|---|
+| VibeBuild | "Describe an app in plain language — get a deployed web app" | #54 of the day, 4 upvotes, 1 comment, not featured | already launched once |
+| TidyMail | "AI email client built for your phone, not your desk" | #41 of the day, 13 upvotes, 6 comments, not featured | already launched once. **That PH page describes an iOS + Android app that connects Yahoo, iCloud, Exchange and AOL. That no longer matches the product: update the product page** |
+| Meeting Mind | "Auto-record meetings, transcribe 120+ languages" | #102 of the day, 4 upvotes, 2 comments, not featured | already launched once. The listing now says 30 transcript languages, not 120+: update the PH page |
+| ReadAloud AI, Audexa | | launched earlier | not in scope |
+| VoxKey | "Free, offline dictation for your Mac" | | **a different product by someone else** (hunted by Rodrigo Uroz). The name clashes: our PH launch needs a distinct product name/URL, e.g. "VoxKey for Android" |
+
+Not on PH yet: Gaugemint, ScribeAI (there is an unrelated "ScribeAI – Launch", usescribeai.com), SimplyApply, GymLog, Pixora.
+
+PH lets an already launched product launch again only with a significant update, and not within six months of the last launch, and that launch goes on the existing product page. For VibeBuild, TidyMail and Meeting Mind the kits below are written as relaunches, with notes on what is new. Check the last launch date on each product page before picking a date.
+
+Suggested order (owner picks dates): Gaugemint first (new on PH, and a web dev/analytics tool fits PH's audience), then ScribeAI, SimplyApply, then the relaunches. Launch at 12:01 am Pacific, one product per week at most.
+
+### Kit: Gaugemint (new launch)
+
+- **Name:** Gaugemint
+- **Tagline (54):** Simple web analytics without cookies or a cookie banner
+- **Link:** https://gaugemint.com
+- **Topics:** Analytics, Privacy, Developer Tools, SaaS
+- **Pricing:** Free options (Free plan: 3,000 events a month, 1 site, no card)
+- **Description (≤260):** Traffic stats for small sites with a 2.7 KB script that sets no cookies and keeps no IP addresses. Visitors, pages, sources, countries and devices on one page, plus goals, funnels, a weekly email, read-only share links and an embeddable dashboard.
+- **First maker comment:**
+  > Hi Product Hunt, I'm Sushanth, a solo developer. I built Gaugemint because I wanted to know whether anyone was reading my small sites without adding a cookie banner or a heavy analytics setup.
+  >
+  > It's one line in your `<head>`: a 2.7 KB script, served from gaugemint.com, that sets no cookies and keeps no IP addresses. The dashboard is a single page with visitors, pageviews, bounce rate, visit duration, top pages, sources, countries and devices. You can count sign-ups and clicks as goals, check funnels, get a weekly email, share a read-only link, and embed the dashboard in your own admin page. There are read-only API keys and a setup for agencies with several client sites.
+  >
+  > The Free plan covers 3,000 events a month for one site, no card needed. I'd really like to hear what's missing for your site.
+- **Gallery:** (1) https://gaugemint.com/site/og.png (1200×630); (2) a screenshot of the demo dashboard (https://gaugemint.com, "Try the demo"), still to be captured at 1270×760; (3) the install snippet / settings page, still to be captured. Thumbnail: the logo (`gap-products/plausible/public/site/favicon.svg`, export to 240×240 PNG).
+
+### Kit: ScribeAI (new launch)
+
+- **Name:** ScribeAI
+- **Tagline (54):** Turn lectures, YouTube videos and PDFs into study notes
+- **Link:** https://scribeai.online (also Google Play: com.kreativekoala.scribeai)
+- **Topics:** Education, Productivity, Artificial Intelligence, Android
+- **Pricing:** Free options (free with fair daily limits; Pro adds podcasts and a meeting bot)
+- **Description:** Paste a YouTube link, record a lecture or add a PDF, DOCX, PPT or TXT file, and ScribeAI writes a summary and key points. Then chat with the note, turn it into flashcards, quizzes or a mind map, and export to PDF, Word or Google Drive. Web and Android, 75 app languages.
+- **First maker comment:**
+  > Hi Product Hunt, I'm Sushanth. ScribeAI started as a YouTube summarizer and grew into a study tool: you give it a video, a recorded lecture, a document or a photo of a printed page, and it writes notes you can actually study from.
+  >
+  > From any note you can ask questions, generate flashcards and quizzes, open a mind map, and export to PDF or Word or straight to Google Drive. Videos without captions work too, and you choose the language your notes are written in.
+  >
+  > Notes, transcription, summaries, chat, quizzes, flashcards, mind maps and exports are free with fair daily limits. Pro is optional and adds podcasts and a meeting bot. I'd love feedback from students on what would make the notes more useful.
+- **Gallery:** the 11 current Play screenshots (Play Console > ScribeAI > Store listing), led by "Turn videos and audio into Notes", "Summary", "Quizzes on your notes", "Flashcards from a note". Local copies: `ScribeAI/android/fastlane/metadata/android/en-US/images/phoneScreenshots/` and `ScribeAI/web-app/public/screenshots/` (web shots fit PH's 1270×760 better).
+
+### Kit: SimplyApply (new launch)
+
+- **Name:** SimplyApply
+- **Tagline (52):** Find jobs, autofill applications, and track every one
+- **Link:** https://www.simplyappl.ai (also Google Play: com.kreativekoala.simplyapply)
+- **Topics:** Hiring, Productivity, Chrome Extensions (if the autofill ships as an extension), Android
+- **Pricing:** Free
+- **Description:** Search roles taken from employers' own career pages, shortlist with a swipe, and let SimplyApply fill in Greenhouse, Lever and Ashby applications from your saved profile. A tracker takes each job from Shortlisted to Offer, with follow-up reminders.
+- **First maker comment:**
+  > Hi Product Hunt, I'm Sushanth. Applying for jobs means typing the same details into the same forms over and over, then losing track of where each application stands. SimplyApply handles both parts.
+  >
+  > On simplyappl.ai, autofill fills applications on Greenhouse, Lever, Ashby and more from a profile you save once. Job search pulls roles from employers' own career pages, with filters for remote, job type, recency and minimum salary, and saved searches with alerts. The tracker moves each job through Shortlisted, Applied, Interviewing, Offer and Rejected, with notes and follow-up reminders, and your shortlist syncs between the Android app and the web.
+  >
+  > It's free to use; some AI features have a free usage limit. I'd love to hear which application sites it should support next.
+- **Gallery:** the 5 current Play screenshots ("See how well you fit", "Finish on your computer", "Browse any company", "Shortlist with one tap", …), plus a 1270×760 web capture of autofill working on a Greenhouse form (still to be captured).
+
+### Kit: VibeBuild (relaunch on the existing PH page)
+
+- **Tagline (52):** Describe an app in plain English, get a live link
+- **What's new since the first launch:** Telegram bot (@Vibebuilder_bot), shared apps that visitors fill in without signing in (polls, guest lists, leaderboards), orders, bookings and contact forms with a Data panel, a security check before publishing, visitor stats, and your own yourapp.vibebuild.cc address
+- **Topics:** No-Code, Developer Tools, Artificial Intelligence, Android
+- **First maker comment:**
+  > Hi again Product Hunt. VibeBuild turns one sentence into a working web app with a live link. Since we were last here it has changed a lot: you can now build from Telegram by messaging @Vibebuilder_bot, published apps can take orders, bookings and contact messages (they land in a Data panel), visitors can fill in polls, guest lists and leaderboards without signing in, and every app gets a security check before it goes live.
+  >
+  > It runs on the web, on Android and in Telegram, and it's free for now while we grow, with fair-use limits and no card. The thing I most want to know: what did you try to build that it got wrong?
+- **Gallery:** Play screenshots 1–3 ("Describe the app you want", "Watch AI build it", "Try a live preview"). **Don't use the old fastlane shot 4**: its "My Apps" grid shows made-up view counts (1.2k views etc.) that would read as real traction.
+
+### Kit: TidyMail (relaunch on the existing PH page)
+
+- **Tagline (50):** Email sorted into what you owe, who owes you, and FYI
+- **Fix first:** the existing PH product page says iOS + Android and lists Yahoo, iCloud, Exchange and AOL. Today TidyMail is Gmail and Outlook on the web and Android. Update the page before relaunching (no iOS mention)
+- **What's new:** You owe / Waiting on / FYI sorting, with a reason line on every thread; a web app at tidymail.dev; sender-grouped cleanup with one-click unsubscribe
+- **Topics:** Email, Productivity, Artificial Intelligence, Android
+- **First maker comment:**
+  > Hi again Product Hunt. I rebuilt TidyMail around two questions: who is still waiting on me, and who never wrote back? It sorts Gmail or Outlook threads into You owe, Waiting on and FYI, and shows a one-line reason under each subject that you can check and change. Waiting on isn't an AI guess: it's just the threads where you wrote last.
+  >
+  > It also summarizes long threads, suggests replies you edit before sending, and groups newsletters by sender so one tap clears or unsubscribes them. It's on the web at tidymail.dev and on Android, with a free plan. What would make you trust an email sorter?
+- **Gallery:** the 4 current Play screenshots ("See who needs a reply", "Ask AI about your mail", "Get replies drafted", "Tidy up your inbox") plus a 1270×760 capture of the tidymail.dev three-column view (still to be captured).
+
+### Kit: Meeting Mind (relaunch on the existing PH page)
+
+- **Tagline (49):** Free AI meeting notes, summaries and action items
+- **Fix first:** the existing PH tagline says "120+ languages"; the listing now says 30 transcript languages
+- **What's new:** a bot for Zoom, Google Meet and Teams, the meetingmind.org web app with audio upload, action items that turn into to-dos, questions across meetings, recordings up to 8 hours
+- **Topics:** Meetings, Productivity, Artificial Intelligence, Android
+- **First maker comment:**
+  > Hi again Product Hunt. Meeting Mind records a meeting, lecture or interview and gives you a transcript with speaker labels, a summary and action items that turn into to-dos. Since the first launch you can send a bot to Zoom, Google Meet or Teams (it joins as a visible participant called Meeting Mind), upload audio on the web at meetingmind.org, record for up to 8 hours, and ask questions across your meetings.
+  >
+  > It's free, with no card and no subscription; bot time has a monthly limit. I'd love to hear what you'd want from the summary that it doesn't give you yet.
+- **Gallery:** the 7 current Play screenshots ("Record your meetings", "Read the summary", "See who said what", "Tick off action items", …).
+
+### Kit: VoxKey (new launch, name clash)
+
+- **Name on PH:** "VoxKey for Android". Plain "VoxKey" is already a different Mac dictation product on PH
+- **Tagline (55):** Voice typing in any Android app, with a floating bubble
+- **Link:** https://play.google.com/store/apps/details?id=com.voxkey.ime
+- **Topics:** Android, Productivity, Accessibility, Artificial Intelligence
+- **First maker comment:**
+  > Hi Product Hunt, I'm Sushanth. I wanted Wispr-style dictation on Android without replacing my keyboard. With VoxKey, a small bubble appears above whatever keyboard you use when you tap a text box: tap it and talk, or hold it while you speak, and the text goes straight in.
+  >
+  > You can set how formal the result reads separately for chats, work apps and email, keep a personal dictionary for names, and save snippets that expand a short phrase into longer text. It works in 27 languages, and offline in English. Free mode uses your phone's own speech recognizer; VoxKey Cloud is an optional paid plan with a free 10-minute trial. Feedback on which apps it struggles in would help a lot.
+- **Gallery:** the 8 current Play screenshots. PH has no "Android only" badge, so say "Android" in the first gallery image.
+
+### Kit: GymLog (new launch; low priority for PH)
+
+- **Tagline (50):** Free workout log: no ads, no account, works offline
+- **Link:** https://play.google.com/store/apps/details?id=com.kreativekoala.gymlog
+- **Topics:** Fitness, Health, Android
+- **First maker comment:**
+  > Hi Product Hunt, I'm Sushanth. GymLog is the workout log I wanted: open it, log a set in a few taps with last time's numbers right next to it, and get out. There are no ads, no subscription and no account, and it works offline. Ready-made routines (push/pull/legs, upper/lower, full body), 140+ exercises plus your own, supersets, RPE, a rest timer in the notification, and history by month. I'd love to hear what you'd need to switch from your current log.
+- **Gallery:** the 4 current Play screenshots.
+
+### Pixora
+
+Not ready for PH: the store listing itself says cleanup and archiving are "paid plans, which are not available yet". Launch when those ship.
+
+## Reusable copy for directories (SaaSHub etc.)
+
+| App | Short (one sentence) | Competitors to list |
+|---|---|---|
+| Gaugemint | Privacy-friendly web analytics for small sites: a 2.7 KB script, no cookies, no IP addresses kept. | Plausible, Fathom, Google Analytics, Simple Analytics, Umami |
+| VibeBuild | AI app builder: describe a web app in plain English, preview it, and publish it to your own link. No code. | Lovable, Bolt.new, Replit, v0 |
+| TidyMail | AI email app for Gmail and Outlook that sorts threads into You owe, Waiting on and FYI, each with a reason line. | Superhuman, SaneBox, Shortwave, Spark |
+| Meeting Mind | Record or send a bot to Zoom, Meet or Teams and get a transcript, summary and action items, then ask questions. | Otter.ai, Fireflies.ai, tl;dv, Fathom |
+| ScribeAI | AI note taker for studying: summarize YouTube videos, lectures and documents into notes, flashcards and quizzes. | Otter.ai, NoteGPT, Notta, Quizlet |
+| SimplyApply | Job search, one-click application autofill for Greenhouse, Lever and Ashby, and an application tracker. | Simplify, Teal, Huntr, LazyApply |
+| VoxKey | Voice dictation for Android: a small bubble above your keyboard turns speech into text in almost any app. | Wispr Flow, Gboard voice typing, Willow Voice |
+| GymLog | Free workout log for lifters with routines, a rest timer and progress history. No ads, no account, offline. | Strong, Hevy, JEFIT |
