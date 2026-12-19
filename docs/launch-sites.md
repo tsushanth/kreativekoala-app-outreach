@@ -29,7 +29,7 @@ All nine are live. Copy came from the current Play listings and websites, not fr
 | DevHunt | GitHub `tsushanth` | new account, GitHub OAuth |
 | TinyLaunch | t.sushanth@gmail.com, handle `kreativekoala` | new account, Google |
 | Indie Hackers | existing account `sushanth9` (t.sushanth@gmail.com via Google) | existing (5 product pages added) |
-| Product Hunt | not signed in on the phone | see Product Hunt section |
+| Product Hunt | existing maker account `@sushanth_tiruvaipati` (Google, t.sushanth@gmail.com) | existing; signed in on the S22 phone Chrome 2026-12-19 |
 
 ## Results: app × site
 
@@ -105,30 +105,48 @@ For every IH page: the business model and start date come from the Play listing 
 | BetaList | skipped: no free plan | Its agent API (https://betalist.com/agent) lists only paid plans (Lite, Standard, Premium) |
 | Fazier | skipped: backlink required | The free "Basic" tier requires a backlink to Fazier on the homepage or footer |
 | Microlaunch | skipped: paid only | The account was created (Google), but launching needs a premium credit ("Buy a premium credit first"). There is no free path |
-| Product Hunt | not launched (as instructed) | See below |
+| Product Hunt | 2 launches scheduled (VoxKey for Android 9 Jan, Gaugemint 16 Jan) | See below |
 
 ## Product Hunt
 
-**Account status:** the phone's Chrome is **not signed in** to Product Hunt. The owner does have a PH maker account (Sushanth Tiruvaipati): hunted.space shows earlier PH posts that the owner hunted. Signing in on the phone needs the owner (PH sign-in uses Google, X, Apple or a magic email link; I didn't sign in, so I couldn't create a second account by mistake).
+**Account status (2026-12-19, 11:45):** signed in on the S22's Chrome to the owner's existing maker account **@sushanth_tiruvaipati** (Sushanth Tiruvaipati) with Google (t.sushanth@gmail.com). Google sign-in is an icon-only button on the PH login page, which is why the earlier check only saw LinkedIn, GitHub and X. No new account was created.
+
+**Scheduled (12:01 am PT, free, no paid boost):**
+
+| Product | Date | Launch URL | Notes |
+|---|---|---|---|
+| VoxKey for Android | Sat 9 Jan 2027 | https://www.producthunt.com/posts/voxkey-for-android | new product; link = Play listing; 8 Play screenshots; tags Android, Productivity, Artificial Intelligence (PH has no Accessibility tag); Free Options; kit maker comment |
+| Gaugemint | Sat 16 Jan 2027 | https://www.producthunt.com/posts/gaugemint | new product; link = gaugemint.com; gallery = og.png + 2 captures of gaugemint.com/demo (one shows the "Demo data, generated" notice); tags Analytics, Privacy, Developer Tools; Free Options; kit maker comment |
+| (23 Jan slot) | not scheduled | | see below |
+
+**23 Jan slot, not scheduled, two reasons:** (1) PH only schedules up to 30 days ahead; on 19 Dec the latest date offered was 19 Jan, so 23 Jan can be picked from about 24 Dec. (2) **ScribeAI is already on PH**: the owner's account launched it on 9 Jun 2026 (https://www.producthunt.com/products/scribeai-2, 3 points). hunted.space missed it. So ScribeAI fails the same "not already on PH" rule that ruled out VibeBuild. Next by that rule is SimplyApply (not on PH). Owner to pick: SimplyApply as a new launch, or ScribeAI as a relaunch on its existing page (allowed, it's more than 6 months since 9 Jun). Assets for SimplyApply are ready to upload (5 Play screenshots + icon).
+
+**Existing pages corrected (owner OK'd, 2026-12-19):**
+- TidyMail product description, before: "AI email client for iOS + Android. Connects Gmail, Outlook, Yahoo, iCloud, Exchange, AOL — auto-sorts mail into Updates, Promos, Social, Todos. AI bulk-triage ('mark these 14 as done'), AI compose, AI attachment summaries. Mobile-first indie alternative to Superhuman." After: "AI email client for Android and the web. Connects Gmail and Outlook and sorts threads into what you owe a reply, what you're waiting on, and FYI, with a line saying why. AI thread summaries, suggested replies, and sender-grouped cleanup with one-click unsubscribe. Mobile-first indie alternative to Superhuman." The launch's own description got the same text minus "with a line saying why" and the Superhuman line (260-character limit). Checked against the Play listing and tidymail.dev (Gmail and Outlook only; no iOS); bulk-triage and attachment summaries aren't in the current app code. Tagline unchanged.
+- Meeting Mind tagline (product and launch), before: "Auto-record meetings, transcribe 120+ languages". After: "Auto-record meetings, transcribe in 30 languages" (Play listing: "TRANSCRIPTS IN 30 LANGUAGES").
+- Meeting Mind description (product and launch): "120+ languages" changed to "30 languages"; "End-to-end encrypted. iOS + Android." changed to "Android and web (meetingmind.org)." There's no end-to-end encryption (audio is transcribed on the server) and no iOS app. The calendar auto-join and phone-call sentences were left as they were (not checked against the current app).
+- Not changed: the pinned June maker comments. Meeting Mind's still says "iOS + Android". Comments are part of the launch record; the owner can edit them if they want.
+- Note: meetingmind.org says "36+ languages" and the Play listing says 30. PH now follows the Play listing; the website needs fixing in one direction or the other.
 
 **Already on Product Hunt (from hunted.space, 2026-12-19):**
 
 | Product | PH tagline used | Result | Note |
 |---|---|---|---|
+| ScribeAI | "Turn any video, lecture, or PDF into flashcards and quizzes" | launched 9 Jun 2026 | already on PH (products/scribeai-2; missed by hunted.space) |
 | VibeBuild | "Describe an app in plain language — get a deployed web app" | #54 of the day, 4 upvotes, 1 comment, not featured | already launched once |
 | TidyMail | "AI email client built for your phone, not your desk" | #41 of the day, 13 upvotes, 6 comments, not featured | already launched once. **That PH page describes an iOS + Android app that connects Yahoo, iCloud, Exchange and AOL. That no longer matches the product: update the product page** |
 | Meeting Mind | "Auto-record meetings, transcribe 120+ languages" | #102 of the day, 4 upvotes, 2 comments, not featured | already launched once. The listing now says 30 transcript languages, not 120+: update the PH page |
 | ReadAloud AI, Audexa | | launched earlier | not in scope |
 | VoxKey | "Free, offline dictation for your Mac" | | **a different product by someone else** (hunted by Rodrigo Uroz). The name clashes: our PH launch needs a distinct product name/URL, e.g. "VoxKey for Android" |
 
-Not on PH yet: Gaugemint, ScribeAI (there is an unrelated "ScribeAI – Launch", usescribeai.com), SimplyApply, GymLog, Pixora.
+Not on PH yet: SimplyApply, GymLog, Pixora (Gaugemint and VoxKey for Android are now scheduled). ScribeAI **is** on PH (see above).
 
 PH lets an already launched product launch again only with a significant update, and not within six months of the last launch, and that launch goes on the existing product page. For VibeBuild, TidyMail and Meeting Mind the kits below are written as relaunches, with notes on what is new. Check the last launch date on each product page before picking a date.
 
-**Scheduling request (2026-12-19), not done:** the coordinator passed on the owner's "your call" and allowed scheduling VoxKey (Sat 9 Jan 2027), Gaugemint (Sat 16 Jan) and VibeBuild (Sat 23 Jan) at 12:01 am PT, *only if the owner's PH account is signed in on the phone*. I checked again at 11:05: it is not (producthunt.com/my/products redirects to login, which offers LinkedIn, GitHub and X). I didn't sign in, because a sign-in with a provider the owner never linked would create a second, unwanted PH account. So nothing is scheduled. When the owner signs in on the phone (with whichever provider their maker account uses), these points apply to the three dates:
+**Earlier note (11:05, superseded by the sign-in above):** scheduling was first held back because no PH sign-in was visible; the reasoning on the three dates still applies:
 - VoxKey: launchable as a new product, but it needs a distinct name ("VoxKey for Android") because "VoxKey" on PH is another maker's Mac app.
 - Gaugemint: launchable, new on PH.
-- VibeBuild: **already launched on PH**, so it fails the "not already on PH" condition. Following the substitution rule, the 23 Jan slot should go to **ScribeAI** (live web + Android, not on PH, closest fit to PH's audience among the rest; TidyMail and Meeting Mind are also already on PH).
+- VibeBuild: **already launched on PH**, so it fails the "not already on PH" condition. The 23 Jan slot was then given to ScribeAI, but ScribeAI turned out to be on PH already (9 Jun 2026); see "23 Jan slot" above.
 
 Suggested order (owner picks dates): Gaugemint first (new on PH, and a web dev/analytics tool fits PH's audience), then ScribeAI, SimplyApply, then the relaunches. Launch at 12:01 am Pacific, one product per week at most.
 
