@@ -121,6 +121,8 @@ For every IH page: the business model and start date come from the Play listing 
 
 ## Product Hunt
 
+**Pixel check (2026-12-21, ~13:05 PT):** the Pixel 9 Pro's Chrome was signed out of PH; signed in with Google (t.sushanth@gmail.com) to the same account @sushanth_tiruvaipati. Confirmed on the product pages: VoxKey for Android "scheduled for January 9th, 2027 12:01 AM PST" and Gaugemint "scheduled for January 16th, 2027 12:01 AM PST". Nothing was rescheduled. Launch order now: GymLog 2 Jan, VoxKey 9 Jan, Gaugemint 16 Jan, SimplyApply 23 Jan.
+
 **Account status (2026-12-19, 11:45):** signed in on the S22's Chrome to the owner's existing maker account **@sushanth_tiruvaipati** (Sushanth Tiruvaipati) with Google (t.sushanth@gmail.com). Google sign-in is an icon-only button on the PH login page, which is why the earlier check only saw LinkedIn, GitHub and X. No new account was created.
 
 **Scheduled (12:01 am PT, free, no paid boost):**
@@ -129,7 +131,8 @@ For every IH page: the business model and start date come from the Play listing 
 |---|---|---|---|
 | VoxKey for Android | Sat 9 Jan 2027 | https://www.producthunt.com/posts/voxkey-for-android | new product; link = Play listing; 8 Play screenshots; tags Android, Productivity, Artificial Intelligence (PH has no Accessibility tag); Free Options; kit maker comment |
 | Gaugemint | Sat 16 Jan 2027 | https://www.producthunt.com/posts/gaugemint | new product; link = gaugemint.com; gallery = og.png + 2 captures of gaugemint.com/demo (one shows the "Demo data, generated" notice); tags Analytics, Privacy, Developer Tools; Free Options; kit maker comment |
-| (23 Jan slot) | not scheduled | | see below |
+| GymLog | Sat 2 Jan 2027 | https://www.producthunt.com/posts/gymlog-5 (product page https://www.producthunt.com/products/gymlog-4) | new product (no earlier GymLog page on the owner's account: profile maker history and a PH search checked 2026-12-21); scheduled 2026-12-21 from the Pixel. Link = Play listing; gallery = a 1270×760 lead image saying "GymLog for Android" + the 4 current Play screenshots; tags Android, Health & Fitness; pricing Free; maker comment = the GymLog kit plus "It's on Android."; description: "An Android workout log for lifters. Log a set in a few taps with last time's numbers next to it. Starter routines, 140+ exercises plus your own, supersets, RPE, a notification rest timer and progress charts. No ads, no subscription, no account, works offline." No paid add-ons |
+| SimplyApply | Sat 23 Jan 2027 (owner's pick, 2026-12-21) | | **owner picked SimplyApply (new product) over a ScribeAI relaunch; schedule once 23 Jan opens (~24 Dec)**. On 21 Dec the scheduler's last date was Thu 21 Jan |
 
 **23 Jan slot, not scheduled, two reasons:** (1) PH only schedules up to 30 days ahead; on 19 Dec the latest date offered was 19 Jan, so 23 Jan can be picked from about 24 Dec. (2) **ScribeAI is already on PH**: the owner's account launched it on 9 Jun 2026 (https://www.producthunt.com/products/scribeai-2, 3 points). hunted.space missed it. So ScribeAI fails the same "not already on PH" rule that ruled out VibeBuild. Next by that rule is SimplyApply (not on PH). Owner to pick: SimplyApply as a new launch, or ScribeAI as a relaunch on its existing page (allowed, it's more than 6 months since 9 Jun). Assets for SimplyApply are ready to upload (5 Play screenshots + icon).
 
