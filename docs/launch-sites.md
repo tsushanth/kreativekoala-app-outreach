@@ -51,6 +51,8 @@ Status values: live, submitted (pending review), scheduled, draft, blocked: reas
 
 Meeting Mind note: my script typed the alternatives' search text into the name field before the page moved on, so the app was submitted as "Meeting MindOtterFirefliestl;dvFathom". I edited the name to **"Meeting Mind by Kreative Koala"** (plain "Meeting Mind" is taken by another app) and left a note for the reviewers, but the URL slug still holds the garbled name. If the slug is still wrong when it is approved, ask AlternativeTo support (hello@alternativeto.net) to change it to `meeting-mind-by-kreative-koala`.
 
+2026-12-21: checked again. The name shows as "Meeting Mind by Kreative Koala". The edit form (manage-item) has no slug field, so I submitted a suggested edit whose "Note about your changes" asks the reviewers to change the slug to `meeting-mind-by-kreative-koala` and says the garbled slug came from a typing error at submission. If it's still wrong after approval, email hello@alternativeto.net (owner; no emails sent from here). VoxKey's submission shows an optional hint: add pricing (freemium: free mode plus paid VoxKey Cloud).
+
 All listings use the Play icon, 4 Play screenshots (Gaugemint: favicon and og image), maker note "Submitted by the maker (Kreative Koala)", and company "Kreative Koala" (US, kreativekoala.llc), which I created on AlternativeTo.
 
 ### DevHunt (dev tools only)
@@ -93,7 +95,7 @@ I didn't create Uneed drafts for the other apps: the free line is about 10 month
 | TidyMail | live | https://www.indiehackers.com/product/tidymail | 2026-12-19 |
 | Meeting Mind | live (IH's autofill titled it "MeetingMind"; rename to "Meeting Mind" via Edit this page if wanted) | https://www.indiehackers.com/product/meetingmind | 2026-12-19 |
 | ScribeAI | live (IH titled it "Scribe AI") | https://www.indiehackers.com/product/scribe-ai | 2026-12-19 |
-| SimplyApply | blocked: IH limit of 5 new product pages a day was reached; add it on or after 2026-12-20 at https://www.indiehackers.com/products/new | | |
+| SimplyApply | live (added 2026-12-21 after the daily limit reset; verified on the page: Web, Android, Chrome extension, Free, started Oct 2025) | https://www.indiehackers.com/product/simplyapply | 2026-12-21 |
 
 For every IH page: the business model and start date come from the Play listing and git history. No revenue, customer or user counts were entered.
 
