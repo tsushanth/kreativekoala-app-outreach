@@ -29,6 +29,8 @@ All nine are live. Copy came from the current Play listings and websites, not fr
 | DevHunt | GitHub `tsushanth` | new account, GitHub OAuth |
 | TinyLaunch | t.sushanth@gmail.com, handle `kreativekoala` | new account, Google |
 | Indie Hackers | existing account `sushanth9` (t.sushanth@gmail.com via Google) | existing (5 product pages added) |
+| SideProjectors | t.sushanth@gmail.com (Google sign-in, 2026-12-21; no projects existed before) | Google |
+| StartupBase | existing account (Sushanth Tiruvaipati, @tsushanth), used by the earlier Pixel session | existing |
 | Product Hunt | existing maker account `@sushanth_tiruvaipati` (Google, t.sushanth@gmail.com) | existing; signed in on the S22 phone Chrome 2026-12-19 |
 
 ## Results: app × site
@@ -98,6 +100,14 @@ I didn't create Uneed drafts for the other apps: the free line is about 10 month
 | SimplyApply | live (added 2026-12-21 after the daily limit reset; verified on the page: Web, Android, Chrome extension, Free, started Oct 2025) | https://www.indiehackers.com/product/simplyapply | 2026-12-21 |
 
 For every IH page: the business model and start date come from the Play listing and git history. No revenue, customer or user counts were entered.
+
+### New free directories (Pixel session, 2026-12-21)
+
+| Site | App | Status | URL | Date |
+|---|---|---|---|---|
+| SideProjectors | Gaugemint | submitted, pending review (2-3 business days, email on approval). Showcase only: "open to discussing a sale" was **unticked** (it was ticked by default), metrics left blank, ComingUp cross-post not ticked. Logo uploaded; the screenshot uploader didn't attach the image (add one later via My Projects) | https://www.sideprojectors.com/submit/done/125509 (project 125509) | 2026-12-21 |
+| StartupBase | Gaugemint | blocked: owner. Draft complete (verified tagline and description, 5 tags, logo, og.png screenshot, Freemium, kit maker comment), Free plan ($0) selected. StartupBase unlocks the free launch only after the account **upvotes 3 launches and leaves 1 comment or review** on other products. That's engagement in the owner's name, not a listing, so I stopped. Owner: do the 3 upvotes + 1 genuine comment, then "Join the queue" at the URL. 2,537 free launches were queued. Paid Premium $29 / Standard $19 declined. The badge is optional (it only moves the launch up) | https://startupbase.io/submissions/gaugemint/launch | 2026-12-21 |
+| Launching Next | all | blocked: captcha. The free form (paid $99 express upgrade declined) ends with a "Quick Check: What is 2+3?" anti-bot question, and I don't answer captchas. Owner: submit Gaugemint at https://www.launchingnext.com/submit/ with the Gaugemint kit (headline "Cookie-free web analytics for small sites"), side project, $0 marketing spend. One startup per form | https://www.launchingnext.com/submit/ | 2026-12-21 |
 
 ### Sites skipped or blocked
 
