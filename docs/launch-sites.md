@@ -64,6 +64,8 @@ Meeting Mind note: my script typed the alternatives' search text into the name f
 
 2026-12-21 ~17:43 PT (Pixel): AlternativeTo My submissions still lists **all 8 as pending, normal queue, "Waiting 2 days"** (GymLog by Kreative Koala, VoxKey, SimplyApply, ScribeAI, Meeting Mind by Kreative Koala, TidyMail, VibeBuild, Gaugemint). Nothing approved yet, so no edit or email. Meeting Mind still shows the name "Meeting Mind by Kreative Koala" with the garbled slug; plain "Meeting Mind" was not used because another app already has that name. $25/$35 queue-skip offers ignored. Support email drafted (not sent) for use once it's approved with the slug still wrong: see the follow-ups-4 section.
 
+2026-12-23 ~10:15 PT (main session): still **all 8 pending**. Gmail holds only the 2026-12-20 "waiting in a long review queue" emails (one for each app), with no approval mail. The listing URLs are not public: Exa reports them not crawled, and direct fetches hit a Cloudflare block. No slug-fix email sent. Next check: 2026-12-25 10:13 (session cron d62d8d45).
+
 All listings use the Play icon, 4 Play screenshots (Gaugemint: favicon and og image), maker note "Submitted by the maker (Kreative Koala)", and company "Kreative Koala" (US, kreativekoala.llc), which I created on AlternativeTo.
 
 ### DevHunt (dev tools only)
