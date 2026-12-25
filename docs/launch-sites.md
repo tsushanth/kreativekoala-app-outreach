@@ -67,6 +67,8 @@ Meeting Mind note: my script typed the alternatives' search text into the name f
 
 2026-12-23 ~11:45 PT (main session): still **all 8 pending**. Gmail holds only the 2026-12-20 "waiting in a long review queue" emails (one for each app), with no approval mail. The listing URLs are not public: Exa reports them not crawled, and direct fetches hit a Cloudflare block. No slug-fix email sent. Next check: 2026-12-25 10:13 (session cron d62d8d45).
 
+2026-12-25 10:13 PT (main session): still **all 8 pending**. No AlternativeTo mail since 2026-12-20, and both Meeting Mind slugs return a Cloudflare 403. No slug-fix email sent. Next check: 2026-12-27 10:13 (session cron e35e0762).
+
 All listings use the Play icon, 4 Play screenshots (Gaugemint: favicon and og image), maker note "Submitted by the maker (Kreative Koala)", and company "Kreative Koala" (US, kreativekoala.llc), which I created on AlternativeTo.
 
 ### DevHunt (dev tools only)
