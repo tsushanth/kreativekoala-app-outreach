@@ -588,3 +588,11 @@ Mac only (curl, headless Chrome, gh as tsushanth, Gmail read-only). The Pixel wa
 ### Found in passing (owner)
 
 - **npm package `realtime-tts-mcp` 0.3.0** (repo tsushanth/realtime-tts-mcp, public) has a description that names models ("Kokoro-82M", "Orpheus"), which breaks the ReadAloud copy rule. Its server.json (`io.github.tsushanth/realtime-tts-mcp`) was never published to the registry. Fixing it needs a new npm release or a deprecation.
+
+## Owner phone session (Pixel, 2026-12-27 17:00-17:12 PT)
+
+- **SaaSHub: Meeting Mind submitted as "MeetingMind.org"** (plain "Meeting Mind" is taken by meetingmind.kilabyte.io; SaaSHub uses domain-style names, like TidyMail.dev / VibeBuild.cc). Categories Transcription, Note Taking, Productivity, AI, Meeting Notes; competitors Otter.ai, Fireflies.ai, tl;dv; listed as a competitor to Briefly AI, Granola.so, Jamie, Leexi, Notta.ai, Read AI for Desktop, Shadow.do, Transkriptor. Free queue (1-12 weeks). https://www.saashub.com/meetingmind-org
+- **SaaSHub: ReadAloud API submitted.** Name fixed from the prefill "Voice API". Categories Text To Speech, Speech To Text, Developer Tools, AI; competitors Eleven Labs, Deepgram, Cartesia Sonic, Play.ht; listed as a competitor to Azure Speech Services, BeyondWords, Fish Audio, Murf AI, Smallest.ai. Free queue. https://www.saashub.com/readaloud-api
+- The Chrome restart had emptied the categories/competitors; the agent refilled them and the owner pressed Free and Proceed (SaaSHub asks agents to leave the submit to the human).
+- Launching Next and SourceForge (Gaugemint) still filled, not yet submitted. StackShare tab hit a Google sign-in 400; needs the owner to sign in again.
+- AppAgg: all 29 already listed (see the AppAgg section).
