@@ -597,3 +597,4 @@ Mac only (curl, headless Chrome, gh as tsushanth, Gmail read-only). The Pixel wa
 - Launching Next and SourceForge (Gaugemint) still filled, not yet submitted. StackShare tab hit a Google sign-in 400; needs the owner to sign in again.
 - AppAgg: all 29 already listed (see the AppAgg section).
 - 17:15 PT: **Launching Next (Gaugemint) submitted by the owner** (free; $99 upgrade declined). **SourceForge SKIPPED (owner decision):** after Submit it requires a one-time $19 review fee (charged only if published); not paid, submission not completed.
+- 17:19 PT: **StackShare (Gaugemint) still fails on their side.** Form refilled (name Gaugemint, gaugemint.com, docs /docs, one-liner "Cookie-free web analytics for small sites", short description, 7 features, logo auto-fetched); the owner pressed Submit and got "Our categorization service is temporarily unavailable. Please try again in a few minutes", the same error as 2026-12-21. Not listed. Retry on a later phone session.
