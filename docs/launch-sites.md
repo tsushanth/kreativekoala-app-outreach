@@ -596,3 +596,4 @@ Mac only (curl, headless Chrome, gh as tsushanth, Gmail read-only). The Pixel wa
 - The Chrome restart had emptied the categories/competitors; the agent refilled them and the owner pressed Free and Proceed (SaaSHub asks agents to leave the submit to the human).
 - Launching Next and SourceForge (Gaugemint) still filled, not yet submitted. StackShare tab hit a Google sign-in 400; needs the owner to sign in again.
 - AppAgg: all 29 already listed (see the AppAgg section).
+- 17:15 PT: **Launching Next (Gaugemint) submitted by the owner** (free; $99 upgrade declined). **SourceForge SKIPPED (owner decision):** after Submit it requires a one-time $19 review fee (charged only if published); not paid, submission not completed.
