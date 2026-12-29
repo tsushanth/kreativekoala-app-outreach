@@ -73,6 +73,8 @@ Meeting Mind note: my script typed the alternatives' search text into the name f
 
 2026-12-27 11:13 PT: AlternativeTo sent "Last reminder" mails for all 8 (free queue is several thousand apps long, may never be reviewed; only way forward is a paid priority review per app). **Owner decision 2026-12-27: leave all of them in the free queue, do not pay.** Checks continue; the Meeting Mind slug-fix email still goes out if it's approved with the garbled slug.
 
+2026-12-29 PT (main session): still **all 8 pending** (plus ReadAloud API). No AlternativeTo mail since the 2026-12-27 "Last reminder" notices; every listing URL, including both Meeting Mind slugs, still returns a Cloudflare 403. No slug-fix email sent. Next check: 2026-12-31 10:13 (session cron).
+
 All listings use the Play icon, 4 Play screenshots (Gaugemint: favicon and og image), maker note "Submitted by the maker (Kreative Koala)", and company "Kreative Koala" (US, kreativekoala.llc), which I created on AlternativeTo.
 
 ### DevHunt (dev tools only)
