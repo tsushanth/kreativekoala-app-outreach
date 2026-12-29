@@ -625,3 +625,11 @@ Owner request 29 Dec: "use phone UI and do pro near outreach for the new app pro
 | TinyLaunch | skipped | | One free launch per account; Gaugemint holds it (week of 18 Jan) and 6 drafts are queued behind it |
 | Peerlist Launchpad | **scheduled: Week 2 (week of Mon 4 Jan 2027)** | https://peerlist.io/t_sushanth/project/pronear | 2026-12-29 S22 (owner: "verify peerlist, add pronear"). Verified WITHOUT ID: workplace "Founder @ Kreative Koala", Jan 2025-present (owner picked the date), Part-time, verified by code to support@kreativekoala.llc (reaches t.sushanth Gmail); badge "Peerlist verified". Product: same copy as IH/PH, category Productivity (no home-services category exists), built with TypeScript + Cloudflare, logo + desktop cover, 100% complete. "Feature your Launch" ($29+) declined. Email arrives when live |
 | StartupBase | skipped | | The free queue unlocks only after upvoting 3 launches + a comment; we don't upvote |
+| BetaList | skipped (round 2, 2026-12-29) | | Paid plans only now (Lite ~14 days, Standard ~3, Premium ~1); no free queue |
+| Fazier | skipped: free tier needs a Fazier backlink/badge on getpronear.com | | Owner decision + a site change (ProNear session); paid plans $29+ declined |
+| LaunchIgniter | skipped: free tier needs their badge on the homepage | | Same as Fazier |
+| Startup Fame | skipped: free "Verified" plan needs their homepage badge | | Same as Fazier |
+| Firsto | **not submitted yet**: free queue full for 29 Dec (6 free slots/day, resets 00:00 UTC = 16:00 PT); free wait ~180 days | https://firsto.co/projects/submit | Signed in with Google t.sushanth on the Pixel. Retry: paste https://getpronear.com, pick Free |
+| OpenHunts | **not submitted yet**: signed in (Google t.sushanth, Pixel) | https://openhunts.com/projects/submit | Free queue ~60 weeks (badge would skip it; not added). Pixel taken by the owner before the form |
+| Crunchbase, F6S | not started | | No phone free 14:11-15:11 (Pixel handed to the owner, S22 queue) |
+| Launching Next, SaaSHub | not started (prefill for owner) | | Same; owner submits these (captcha / human-only rule) |
