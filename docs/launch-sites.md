@@ -772,3 +772,14 @@ Getting-found work for SimplyApply (com.kreativekoala.simplyapply). Same method 
 | TopRankedApps | **not shared: lookup error** ("Please refresh the page and try again" for every Play URL, also an already-listed one; tried 3 times) | https://toprankedapps.com/share | Retry later |
 
 Already on before today (no action): Product Hunt scheduled Sat 23 Jan 2027 (see the Product Hunt section), AlternativeTo pending since 2026-12-19, Indie Hackers, SideProjectors, PeerPush, PitchWall, TinyLaunch draft, AppAgg tab waiting for the owner. Skipped for the same reasons as the VoxKey round (captcha, Cloudflare, sign-in or paid). Owner items (SaaSHub, Launching Next, AppBrain/Uptodown/Softonic claims) and paste-ready copy: ~/Documents/reports/simplyapply-directories-0101.md.
+
+## Gaugemint: getting found round 2 (Mac, 2027-01-01 evening)
+
+Website (gaugemint.com): release v33 from main 6496436 (gap-plausible PR #17, DEPLOYED.md PR #18). Accuracy fixes ("one small request" now mentions the engagement update; /docs/apps no longer points at the private repo; llms.txt licence line matches the home page), a factual "What it does" list in llms.txt, and new pages /embed-analytics-dashboard, /plausible-alternative and /fathom-alternative. IndexNow 200. kreativekoala.llc About page now has a Gaugemint card (kreative-koala-legal PR #508). Round 1 (release v32, PR #15) was earlier the same day.
+
+| Site | Status | URL | Notes |
+|---|---|---|---|
+| awesome-analytics (GitHub) | **PR opened** | https://github.com/oxnr/awesome-analytics/pull/489 | "Privacy focused analytics" section, tagged `©` `SaaS` like the other hosted tools; demo link included |
+| free-for-dev (GitHub) | **owner to submit** | https://github.com/ripienaar/free-for-dev | The repo refuses AI-made PRs (AGENTS.md) and may block the account, so nothing was submitted. Owner writes the PR by hand using the template. Notes: ~/Documents/reports/gaugemint-directories-0101.md |
+| Lissy93/awesome-privacy, pluja/awesome-privacy | skipped | | open source only (Lissy93 also requires PRs written by a person) |
+| Toolsground, Get Indie Apps | skipped | | AI tools only / iOS and Android apps only |
