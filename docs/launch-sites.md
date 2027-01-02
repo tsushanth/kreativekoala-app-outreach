@@ -783,3 +783,32 @@ Website (gaugemint.com): release v33 from main 6496436 (gap-plausible PR #17, DE
 | free-for-dev (GitHub) | **owner to submit** | https://github.com/ripienaar/free-for-dev | The repo refuses AI-made PRs (AGENTS.md) and may block the account, so nothing was submitted. Owner writes the PR by hand using the template. Notes: ~/Documents/reports/gaugemint-directories-0101.md |
 | Lissy93/awesome-privacy, pluja/awesome-privacy | skipped | | open source only (Lissy93 also requires PRs written by a person) |
 | Toolsground, Get Indie Apps | skipped | | AI tools only / iOS and Android apps only |
+
+## Lean Path: free app directories, no account (2027-01-01)
+
+Getting-found work for Lean Path (Play title "Lean Path: Calorie Counter", com.leanhealthmd.leanhealth). Same method as the VoxKey round: Mac headless Chromium (Playwright), plain public forms only, no accounts, payment, phone or captchas; honeypots left empty, upsells declined. Name used where we type it: "Lean Path - GLP-1 Meal & Weight Log" (the descriptor keeps it apart from Leanpath, the food-waste software company). Website https://leanpathmd.com/. Copy from the brief only: free Android tracking app for adults on or exploring a GLP-1 medicine; meals with calories and optional protein, carbs and fat, daily totals, one-tap re-log, streak, weight trend chart, workouts and step-by-step routines; Google or email sign-in; 18+; not medical advice, no medical care or prescriptions, no dose or injection tracking, no clinician review. No weight-loss claims, no drug brand names. Contact support@leanpathmd.com, submitter "Lean Path Team". Checked first: not on Get Indie Apps, TopRankedApps or Startup Buffer. Already on AppAgg (see the AppAgg section). Insidr, Toolsground, aitoolfor.org, AIMarketly and vona are AI-tool directories (Toolsground's form says "Add your AI tool"); Lean Path has no AI feature, so it was not sent there.
+
+| Site | Status | URL | Notes |
+|---|---|---|---|
+| TopRankedApps (Cool apps) | **live** ("It's live. This is your app's page."; POST /share 303) | https://toprankedapps.com/cool-apps/1568-lean-path-glp-1-meal-weight-log | Play URL, name "Lean Path - GLP-1 Meal & Weight Log", 173-char blurb ending "Not medical advice.", Health & Fitness, App, "I made this", shared by "Lean Path Team". "Get it" goes to the Play listing. The long note field was not filled (hidden behind "Add more") |
+| Startup Buffer | **"Submitted for review ... Already in the free review queue"** (POST /site/save 302 to the receipt page) | https://startupbuffer.com/site/submit | Name as above, website leanpathmd.com, pitch = the 80-char short description, full description from the brief, homepage screenshot (1280x800), category Health, 6 tags, country/city blank. $24.50 Power promotion declined. Private manage link is in ~/Documents/reports/leanpath-directories-0101.md (not here: public repo) |
+| Get Indie Apps | **not listed: daily cap.** The form took the Play URL (pulled "Lean Path: Calorie Counter"), but Publish returned 429 "kreativekoala solutions LLC has reached today's limit of 3 new apps" (other apps used the 3 slots today). Retry after 24 h: Play URL, tagline = the 80-char short description without the final period, Health & Fitness, email support@leanpathmd.com | https://getindieapps.com/submit | No account needed; goes live at once |
+
+### Checked and skipped (Lean Path)
+
+| Site | Reason |
+|---|---|
+| Insidr, Toolsground, aitoolfor.org, AIMarketly, vona | AI-tool directories; Lean Path is not an AI tool |
+| Valeri (valeri.tech) | no account, but its rules turn down "anything that needs an account before you can try it"; Lean Path needs Google or email sign-in |
+| Indie Apps (indie-apps.com), Indie App Catalog | Apple App Store apps only |
+| PWA Directory | PWAs only, and backlink offers |
+| IndieLaunch | login required |
+| Uneed | login + Turnstile |
+| Launching Next | "Quick Check" math question = human check. Owner item |
+| SaaSHub | asks agents to let the human press "Free". Owner item |
+| FindUpApp | 403 / Cloudflare to the Mac |
+| MobileAppDaily | submit page 503 |
+| AlternativeTo, Product Hunt, AppBrain, Uptodown, APKPure | account needed (owner items); existing pages could not be checked (403 to scripts) |
+| Medicare App Library, NHS Apps Library, IEEE medical app registry | formal vetting or assessment (from search results, not opened); not free directories for a tracking app |
+
+Owner items and paste-ready copy: ~/Documents/reports/leanpath-directories-0101.md.
