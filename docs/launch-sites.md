@@ -688,3 +688,33 @@ Owner request 1 Jan (getting-found work on PDFGenius, com.kreativekoala.pdfgeniu
 | All Top AI Tools / aitoolfor.org | **free queue #1903, live 2 Jul 2027** | status: https://directory-submit-seven.vercel.app/s/df04381a-e333-4732-99b5-a9e7d37dd830 | AI spreadsheet and document tool, free plan Yes |
 
 Upsells declined. Skipped for the same reasons as ScribeAI (captcha, sign-in or paid). Needs the owner (account or human check): AlternativeTo (alternative to iLovePDF / Smallpdf / Acrobat Reader), Product Hunt, SaaSHub, Launching Next, Uptodown/Softonic/AppBrain claims; copy in ~/Documents/reports/pdfgenius-directories-0101.md.
+
+## TaskMaster Browser: free AI-tool and AI-agent directories, no account (Mac headless browser, 2027-01-01)
+
+Getting-found work for TaskMaster Browser (Play title "TaskMaster: AI Browser Agent", com.appfactory.taskmasterbrowser). Same method as the ScribeAI round: plain public forms only, no accounts, payment, phone or captchas. Checked first: not on Insidr, Toolsground or aitoolfor.org. Copy from the brief: free tasks (15 a day, 100 a month), no subscription, optional own OpenRouter key; asks before purchase/send/post/delete/account changes; sign-in and CAPTCHA pages handed to the user; saved tasks with reminders; 27 languages. No success rates, no "any website", no model companies named. Contact support@kreativekoala.llc, submitter "TaskMaster Team", logo = Play icon (512 px) or https://kreativekoala.llc/apps/taskmaster/icon.png. The first three used the Play URL (the web page was 404 at the time); AIMarketly used https://kreativekoala.llc/apps/taskmaster/ (200 by then). Owner copy: ~/Documents/reports/taskmasterbrowser-directories-0101.md.
+
+| Site | Status | URL | Notes |
+|---|---|---|---|
+| Insidr AI Tools | **received** ("Thanks, we've got it ... We'll review TaskMaster Browser"; POST /api/tool 200) | https://www.insidr.ai/submit-tools/ | AI Automation Tools, Free |
+| Toolsground | **"Submission received!"** (POST /api/submissions 201; 48 h review) | https://toolsground.io/submit/free | Automation, Free. $9.99 Tool of the Week declined |
+| All Top AI Tools / aitoolfor.org | **free queue #1906, live 2 Jul 2027** | status: https://directory-submit-seven.vercel.app/s/37099066-0a21-4732-8fa7-0735f8c84101 | category "browser agent", free plan Yes. $49 declined |
+| AIMarketly | **in the queue** ("You're in the queue. We emailed you a confirmation. A human editor will review your tool within 48 hours"; POST /api/submissions 200, landed on /submit/success) | https://www.aimarketly.com/submit | Agents & automation, Free, tags AI agent / browser agent / browser automation / Android / productivity. Featured upsell declined. New site for this tracker: no account, free dofollow listing, good for the other apps too |
+| BestAIAgents | **preview only, not published**: after "Preview listing" the page says "In review / Payment pending, Complete payment to publish". Not paid | https://bestaiagents.ai/submit | Web Automation, Closed Source, Free tier. Effectively paid; skip for other apps |
+
+### Checked and skipped (TaskMaster)
+
+| Site | Reason |
+|---|---|
+| AiAgents.Directory (aiagents.directory) | no account, but refuses both the Play URL and kreativekoala.llc/apps/taskmaster/ ("submit the agent's own website, not an article, listing or doc page"); needs an app with its own domain |
+| AI Agents Directory (aiagentsdirectory.com) | free listing, but "we'll ask you to sign in when you save your listing". Owner item |
+| AI Agents Listing (aiagentslisting.com) | sign-in required (basic listing free). Owner item |
+| AI Agents List (aiagentslist.com) | login + listings from $29 |
+| AgentHunter, AI Agent Store | login page |
+| AI Agent Index (theaiagentindex.com) | no account, but B2B-only form (work email, pricing + integrations pages on own site; free listings publish "only if it qualifies"). Skipped as low odds |
+| Best AI Brands | "No FREE Submission", from $10 |
+| aitools.fyi | paid (Stripe on the Tally form) |
+| AgentsIndex | captcha |
+| FindMyAITool | login + paid plans |
+| SaaS AI Tools | account + marketing opt-in |
+| AI Finder, AI Tools Arena, Browse AI Tools | Cloudflare / "I am human" / access denied |
+| Launching Next | human math check (owner) |
