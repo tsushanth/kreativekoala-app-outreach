@@ -756,3 +756,19 @@ The captcha, Cloudflare and paid rows reuse what the ScribeAI, SecureVox and Tas
 | G2, Capterra | business software; not relevant to a consumer Android app |
 
 Owner items and paste-ready copy: ~/Documents/reports/voxkey-directories-0101.md.
+
+## SimplyApply: free directories, no account (2027-01-01)
+
+Getting-found work for SimplyApply (com.kreativekoala.simplyapply). Same method as the ScribeAI/PDFGenius/VoxKey rounds: Mac headless Chromium (Playwright), plain public forms only, no accounts, payment, phone or captchas; honeypots left empty, newsletters unticked, upsells declined. Checked first: no product called SimplyApply in these directories (their sitemaps and search). Website URL = https://www.simplyappl.ai/ ; the Play link is in each description. New app page https://kreativekoala.llc/apps/simplyapply/ went live the same night (kreative-koala-legal #504). Copy from the verified feature list and the live Play listing: jobs from employers' own career pages, filters, saved searches with alerts, swipe/highlighter shortlist synced with simplyappl.ai, "Apply on company site", tracker (Shortlisted, Applied, Interviewing, Offer, Rejected) with notes and follow-up reminders, interview rate, export, Growth skills for AI-related roles, skill checks (a SimplyApply assessment, not a certification), Check my fit (AI-assisted, limited free checks); Chrome extension fills Greenhouse, Lever, Ashby and SmartRecruiters forms and the person submits. Free. No user counts, ratings or competitor names. Contact support@kreativekoala.llc, submitter "SimplyApply Team", logo = Play icon (512 px).
+
+| Site | Status | URL | Notes |
+|---|---|---|---|
+| Insidr AI Tools | **received** ("Thanks, we've got it ... We'll review SimplyApply"; POST /api/tool 200) | https://www.insidr.ai/submit-tools/ | AI Productivity Tools, Free |
+| Toolsground | **"Submission received!"** (POST /api/submissions 201; 48 h review) | https://toolsground.io/submit/free | Productivity, Free. $9.99 Tool of the Week declined |
+| All Top AI Tools / aitoolfor.org | **free queue #1912, live 2 Jul 2027** | status: https://directory-submit-seven.vercel.app/s/c9d8e434-c656-4d9f-997b-5377844bff2f | category "AI career and interview coach", free plan Yes. $49 declined |
+| vona AI Tools Directory | **"Thanks for your submission!"** (reviewed before listing) | https://vonalab.com/en/ai-tools/submit | New tool, Office & productivity, Free; data-protection field = privacy policy link + "the extension never submits". Only the required consent ticked |
+| AIMarketly | **in the queue** ("You're in the queue. We emailed you a confirmation..."; POST /api/submissions 200, /submit/success) | https://www.aimarketly.com/submit | HR & recruiting, Free, tags job search / job tracker / job applications / autofill / Android. Featured upsell declined |
+| Get Indie Apps | **not published: daily limit** ("kreativekoala solutions LLC has reached today's limit of 3 new apps. Come back tomorrow") | https://getindieapps.com/submit | Retry from 2027-01-03 with the Play URL, tagline, category Business |
+| TopRankedApps | **not shared: lookup error** ("Please refresh the page and try again" for every Play URL, also an already-listed one; tried 3 times) | https://toprankedapps.com/share | Retry later |
+
+Already on before today (no action): Product Hunt scheduled Sat 23 Jan 2027 (see the Product Hunt section), AlternativeTo pending since 2026-12-19, Indie Hackers, SideProjectors, PeerPush, PitchWall, TinyLaunch draft, AppAgg tab waiting for the owner. Skipped for the same reasons as the VoxKey round (captcha, Cloudflare, sign-in or paid). Owner items (SaaSHub, Launching Next, AppBrain/Uptodown/Softonic claims) and paste-ready copy: ~/Documents/reports/simplyapply-directories-0101.md.
