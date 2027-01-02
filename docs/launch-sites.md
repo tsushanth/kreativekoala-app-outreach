@@ -57,7 +57,18 @@ Status values: live, submitted (pending review), scheduled, draft, blocked: reas
 | SimplyApply | submitted, pending review | https://alternativeto.net/software/simplyapply/about/ | Teal, Huntr, LazyApply (Simplify not matched) | 2026-12-19 |
 | VoxKey | submitted, pending review | https://alternativeto.net/software/voxkey/about/ | Wispr Flow, Gboard, Willow Voice | 2026-12-19 |
 | GymLog | submitted as "GymLog by Kreative Koala" (another app already uses the name GymLog), pending review | https://alternativeto.net/software/gymlog-by-kreative-koala/about/ | Strong, Hevy, JEFIT | 2026-12-19 |
-| Pixora | skipped: the listing's distinctive features (cleanup, archive) are "not available yet"; list it once they ship | | | |
+| Pixora | see "Pixora - Photo Backup & Cleaner" below (the 12-19 skip no longer applies: cleanup and archive shipped) | | | |
+| ClearVoice Recorder | submitted, pending review (S22, account tsushanth via GitHub; free queue, $25/$35 declined) | https://alternativeto.net/software/clearvoice-recorder/ | Otter.ai, Google Recorder, Rev Voice Recorder, Easy Voice Recorder, Transkriptor | 2027-01-02 |
+| SecureVox | submitted, pending review (S22, account tsushanth via GitHub; free queue, $25/$35 declined) | https://alternativeto.net/software/securevox/ | Otter.ai, Google Recorder, Notta, Rev Voice Recorder, Transkriptor (pricing Commercial, one-time $4.99) | 2027-01-02 |
+| PDFGenius - Offline PDF Tools | submitted, pending review (S22, account tsushanth via GitHub; free queue, $25/$35 declined) | https://alternativeto.net/software/pdfgenius-offline-pdf-tools/ | iLovePDF, Smallpdf, Adobe Acrobat Reader | 2027-01-02 |
+| SurfSense - Screen Time Tracker | submitted, pending review (S22, account tsushanth via GitHub; free queue, $25/$35 declined) | https://alternativeto.net/software/surfsense-screen-time-tracker/ | StayFree, ActionDash, RescueTime, Digital Wellbeing | 2027-01-02 |
+| InboxIQ: SMS Organizer | submitted, pending review (S22, account tsushanth via GitHub; free queue, $25/$35 declined) | https://alternativeto.net/software/inboxiq-sms-organizer/ | Google Messages, Textra (Samsung Messages, QKSMS not on the site) | 2027-01-02 |
+| Pixora - Photo Backup & Cleaner | submitted, pending review (S22, account tsushanth via GitHub; free queue, $25/$35 declined) | https://alternativeto.net/software/pixora-photo-backup-and-cleaner/ | Google Photos, Amazon Photos, Ente Photos, Slidebox (cleanup and archive have shipped) | 2027-01-02 |
+| BabyChrono - Baby Tracker | submitted, pending review (S22, account tsushanth via GitHub; free queue, $25/$35 declined) | https://alternativeto.net/software/babychrono-baby-tracker/ | Huckleberry (others not on the site) | 2027-01-02 |
+| CalcMaster Pro - Calculator & Converter | submitted, pending review (S22, account tsushanth via GitHub; free queue, $25/$35 declined) | https://alternativeto.net/software/calcmaster-pro-calculator-and-converter/ | HiPER Scientific Calculator, Google Calculator (name cut to 40 characters, the site limit) | 2027-01-02 |
+| Lean Path - GLP-1 Meal & Weight Log | submitted, pending review (S22, account tsushanth via GitHub; free queue, $25/$35 declined) | https://alternativeto.net/software/lean-path-glp-1-meal-and-weight-log/ | MyFitnessPal, Cronometer | 2027-01-02 |
+| RiddleVerse | submitted, pending review (S22, account tsushanth via GitHub; free queue, $25/$35 declined) | https://alternativeto.net/software/riddleverse/ | none | 2027-01-02 |
+| TaskMaster Browser | submitted, pending review (S22, account tsushanth via GitHub; free queue, $25/$35 declined) | https://alternativeto.net/software/taskmaster-browser/ | none | 2027-01-02 |
 
 Meeting Mind note: my script typed the alternatives' search text into the name field before the page moved on, so the app was submitted as "Meeting MindOtterFirefliestl;dvFathom". I edited the name to **"Meeting Mind by Kreative Koala"** (plain "Meeting Mind" is taken by another app) and left a note for the reviewers, but the URL slug still holds the garbled name. If the slug is still wrong when it is approved, ask AlternativeTo support (hello@alternativeto.net) to change it to `meeting-mind-by-kreative-koala`.
 
@@ -812,3 +823,25 @@ Getting-found work for Lean Path (Play title "Lean Path: Calorie Counter", com.l
 | Medicare App Library, NHS Apps Library, IEEE medical app registry | formal vetting or assessment (from search results, not opened); not free directories for a tracking app |
 
 Owner items and paste-ready copy: ~/Documents/reports/leanpath-directories-0101.md.
+
+## Directory signups on the phones (2027-01-02, dir-signups agent)
+
+Plan built from every `~/Documents/reports/*-directories-0101.md` file, grouped by directory. Free options only; every paid or "featured" offer was declined. No upvotes, comments or reviews were posted. AlternativeTo results are in the AlternativeTo table above. Per-product lines are in each notes file.
+
+| Site | Product | Status | URL | Date |
+|---|---|---|---|---|
+| TopRankedApps | SimplyApply | **live** (no account, Pixel). Productivity & Notes, maker badge, shared by "SimplyApply Team", email support@kreativekoala.llc | https://toprankedapps.com/cool-apps/1576-simplyapply | 2027-01-02 |
+| Indie Hackers | RiddleVerse | **live** (account sushanth9, Pixel). 154-char copy, Free + Advertising, started Mar 2026, auto-added images; Stripe not connected ("Publish without it") | https://www.indiehackers.com/product/riddleverse | 2027-01-02 |
+| Indie Hackers | Lean Path - GLP-1 Meal & Weight Log | **live** (account sushanth9, Pixel). 148-char copy from the approved short blurb, Free, started Apr 2026, website leanpathmd.com | https://www.indiehackers.com/product/lean-path-glp-1-meal-weight-log | 2027-01-02 |
+| PeerPush | RiddleVerse | submitted, free queue **#27627** (est. ~May 21) (account t.sushanth@gmail.com, Pixel). Website kreativekoala.llc/apps/riddleverse/, Freemium, Play link; $45 / $27 declined; automatic maker upvote (owner accepted 12-21) | https://peerpush.com/p/riddleverse | 2027-01-02 |
+| PeerPush | Lean Path | **blocked**: draft made but the free queue refused it: "You already have 10 products waiting in the free queue. Add another once one of them launches." Retry when one of ours launches | https://peerpush.com/p/lean-path-glp-1-meal-weight-log (unpublished) | 2027-01-02 |
+| PitchWall | RiddleVerse | submitted, **Under Review** (free: "more than 30 days") (account t.sushanth@gmail.com via Google, Pixel). Tags Puzzle Games / brain training / mobile games, Play link, icon + 1 site screenshot; $99 declined | https://pitchwall.co/product/riddleverse | 2027-01-02 |
+| PitchWall | Lean Path | submitted, **Under Review** (account t.sushanth@gmail.com via Google, Pixel). Full approved copy, Play link, Play icon + og image; $99 declined | https://pitchwall.co/product/lean-path-glp-1-meal-weight-log | 2027-01-02 |
+| AI Agents Listing | TaskMaster Browser | submitted, free listing (new account: Google puzzleverseai@gmail.com, Pixel); **publishes only after our badge with a backlink is on the site** (owner decision). Contact support@kreativekoala.llc; newsletter unticked | https://aiagentslisting.com/taskmaster-browser (expected) | 2027-01-02 |
+| AI Agents Directory | TaskMaster Browser | account made (Google puzzleverseai@gmail.com), draft saved, **not published**: free listing needs an AAD badge with a backlink, else $19+ (owner decision) | https://aiagentsdirectory.com/submit-agent | 2027-01-02 |
+| AgentHunter | TaskMaster Browser | account made (Google puzzleverseai@gmail.com), **not submitted**: free tier needs a verified backlink first, else $79 (owner decision) | https://agenthunter.io/submit | 2027-01-02 |
+| Insidr AI Tools | ClearVoice Recorder | submitted, pending review (no account, Mac headless; contact clearvoice@kreativekoala.llc; AI Productivity Tools, Free) | https://www.insidr.ai/submit-tools/ | 2027-01-02 |
+| Toolsground | ClearVoice Recorder | submitted, pending review, 48 h (no account, Mac headless; contact clearvoice@kreativekoala.llc; Audio/Voice, Free). Sent twice by mistake about a minute apart, identical content | https://toolsground.io/submit/free | 2027-01-02 |
+| Get Indie Apps | Lean Path, SimplyApply, others | **daily cap**: "reached today's limit of 3 new apps" still showing 01-01 22:55 PT; looks like a rolling 24 h. Retry after 22:55 PT 01-02, at most 3 a day | https://getindieapps.com/submit | 2027-01-02 |
+
+ClearVoice contact email: from 2027-01-02 every ClearVoice sign-up uses clearvoice@kreativekoala.llc. The existing ClearVoice listing (AlternativeTo, account tsushanth via GitHub) has no contact-email field, so nothing needed changing. Insidr and Toolsground (above) use clearvoice@kreativekoala.llc.
