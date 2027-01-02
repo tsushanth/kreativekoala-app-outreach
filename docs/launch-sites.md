@@ -664,3 +664,15 @@ Owner request 1 Jan ("do the same getting found work on scribeai"). Plain public
 | AI Tools Insider, AIToolMall, Best AI Tools | reCAPTCHA / Turnstile (AIToolMall also lists NSFW categories) |
 | AI Tools Directory (aitoolsdirectory.com) | still says AI-written descriptions are discarded (see the earlier skip) |
 | aitoolnet, topai.tools | Cloudflare challenge page |
+
+## ReadAloud AI and Audexa: free AI-tool directories, no account (Mac headless browser, 2027-01-01)
+
+Owner request 1 Jan ("do the same getting found work on readaloud" / "... on audexa"). Same method and site list as the ScribeAI round above: plain public forms, no accounts, payment, phone or captchas. Checked first: neither app was on Insidr, Toolsground or aitoolfor.org (search / tool URLs). Audexa already has a ToolMage page (https://www.toolmage.com/en/tool/audexa/, older copy that mentions iOS) and a Product Hunt page. Copy from the live Play descriptions; ReadAloud copy names no engine, model or vendor; no iOS. Pricing "Free" for both. Contacts: ReadAloud support@readaloudai.org (from /reader), Audexa support@kreativekoala.llc (the address on audexa.app). Logos = the Play icons (512 px). Links: https://readaloudai.org/reader and https://audexa.app.
+
+| Site | ReadAloud AI | Audexa |
+|---|---|---|
+| Insidr AI Tools (https://www.insidr.ai/submit-tools/) | **received** ("Thanks, we've got it ... We'll review ReadAloud AI"), AI Audio Generators, Free | **received**, AI Audio Generators, Free |
+| Toolsground (https://toolsground.io/submit/free) | **"Submission received!"** (48 h review), Audio/Voice | **"Submission received!"**, Audio/Voice |
+| All Top AI Tools / aitoolfor.org | **free queue #1900, live 2 Jul 2027**, AI voice generator; status https://directory-submit-seven.vercel.app/s/461f263b-7234-4940-83fc-59e36e0a8123 | **free queue #1901, live 2 Jul 2027**, AI summarizer (no podcast category); status https://directory-submit-seven.vercel.app/s/c3b88554-a001-4a2b-bff6-bcc69ad3b2e0 |
+
+$9.99 / $49 upsells declined. Skipped for the same reasons as ScribeAI (captcha, sign-in or paid): FutureTools, AI Valley, TopAI.tools, Toolsfine, EasyWithAI, TAAFT (paid), Toolify and TAAFT (Cloudflare 403 to the Mac), ToolPilot ($50 + reCAPTCHA), Futurepedia (no public free submit page found). Needs the owner or a signed-in browser: AlternativeTo (account tsushanth, signed in only on the phones; ReadAloud AI as alternative to Speechify / NaturalReader / Voice Dream, Audexa to NotebookLM / Huxe), SaaSHub (asks agents to let the human press Free).
