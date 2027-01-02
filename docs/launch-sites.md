@@ -379,13 +379,14 @@ Suggested order (owner picks dates): Gaugemint first (new on PH, and a web dev/a
 ### Kit: VoxKey (new launch, name clash)
 
 - **Name on PH:** "VoxKey for Android". Plain "VoxKey" is already a different Mac dictation product on PH
-- **Tagline (55):** Voice typing in any Android app, with a floating bubble
+- **Tagline (49):** Speak instead of typing in almost any Android app
 - **Link:** https://play.google.com/store/apps/details?id=com.voxkey.ime
 - **Topics:** Android, Productivity, Accessibility, Artificial Intelligence
 - **First maker comment:**
-  > Hi Product Hunt, I'm Sushanth. I wanted Wispr-style dictation on Android without replacing my keyboard. With VoxKey, a small bubble appears above whatever keyboard you use when you tap a text box: tap it and talk, or hold it while you speak, and the text goes straight in.
+  > Hi Product Hunt, I'm Sushanth. I wanted to talk instead of type on Android without giving up my keyboard. With VoxKey, when you tap a text box, a small bubble appears next to whatever keyboard you already use: tap it and talk, or press and hold it while you speak, and your words go in at the cursor.
   >
-  > You can set how formal the result reads separately for chats, work apps and email, keep a personal dictionary for names, and save snippets that expand a short phrase into longer text. It works in 27 languages, and offline in English. Free mode uses your phone's own speech recognizer; VoxKey Cloud is an optional paid plan with a free 10-minute trial. Feedback on which apps it struggles in would help a lot.
+  > You can set how formal the result reads for each kind of app (chats, work, email, notes and more), keep a personal dictionary so names are spelled your way, and save snippets that turn a short phrase into longer text. You can dictate in 29 languages, and offline in English. Free mode uses your phone's own speech recognizer; VoxKey Cloud is an optional paid plan, and you can try it with 10 free cloud minutes. I'd love to hear which apps you use it in most.
+- **Wording checked** against VoxKey 0.9.20 (commit 7064254) and approved by the owner 2027-01-02.
 - **Gallery:** the 8 current Play screenshots. PH has no "Android only" badge, so say "Android" in the first gallery image.
 
 ### Kit: GymLog (new launch; low priority for PH)
