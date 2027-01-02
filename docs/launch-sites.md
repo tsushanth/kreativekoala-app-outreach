@@ -676,3 +676,15 @@ Owner request 1 Jan ("do the same getting found work on readaloud" / "... on aud
 | All Top AI Tools / aitoolfor.org | **free queue #1900, live 2 Jul 2027**, AI voice generator; status https://directory-submit-seven.vercel.app/s/461f263b-7234-4940-83fc-59e36e0a8123 | **free queue #1901, live 2 Jul 2027**, AI summarizer (no podcast category); status https://directory-submit-seven.vercel.app/s/c3b88554-a001-4a2b-bff6-bcc69ad3b2e0 |
 
 $9.99 / $49 upsells declined. Skipped for the same reasons as ScribeAI (captcha, sign-in or paid): FutureTools, AI Valley, TopAI.tools, Toolsfine, EasyWithAI, TAAFT (paid), Toolify and TAAFT (Cloudflare 403 to the Mac), ToolPilot ($50 + reCAPTCHA), Futurepedia (no public free submit page found). Needs the owner or a signed-in browser: AlternativeTo (account tsushanth, signed in only on the phones; ReadAloud AI as alternative to Speechify / NaturalReader / Voice Dream, Audexa to NotebookLM / Huxe), SaaSHub (asks agents to let the human press Free).
+
+## PDFGenius: free tool directories, no account (Mac headless browser, 2027-01-01)
+
+Owner request 1 Jan (getting-found work on PDFGenius, com.kreativekoala.pdfgenius). Same method and site list as the ScribeAI round: plain public forms, no accounts, payment, phone or captchas. Name "PDFGenius - Offline PDF Tools" (other Play apps are called "PDF Genius"). URL = the Play listing (kreativekoala.llc/apps/pdfgenius/ was still 404). Copy from the live Play description and the app on origin/main: merge, split, compress, PDF pages to PNG, on-device OCR, viewer; free with an optional Pro plan for unlimited OCR; no editor/scanner/sign/PDF-to-Word claims. Contact support@kreativekoala.llc, submitter "PDFGenius Team", logo = Play icon (512 px).
+
+| Site | Status | URL | Notes |
+|---|---|---|---|
+| Insidr AI Tools | **received** ("Thanks, we've got it ... We'll review PDFGenius - Offline PDF Tools") | https://www.insidr.ai/submit-tools/ | AI Productivity Tools, Freemium |
+| Toolsground | **"Submission received!"** (48 h review) | https://toolsground.io/submit/free | Productivity, Freemium |
+| All Top AI Tools / aitoolfor.org | **free queue #1903, live 2 Jul 2027** | status: https://directory-submit-seven.vercel.app/s/df04381a-e333-4732-99b5-a9e7d37dd830 | AI spreadsheet and document tool, free plan Yes |
+
+Upsells declined. Skipped for the same reasons as ScribeAI (captcha, sign-in or paid). Needs the owner (account or human check): AlternativeTo (alternative to iLovePDF / Smallpdf / Acrobat Reader), Product Hunt, SaaSHub, Launching Next, Uptodown/Softonic/AppBrain claims; copy in ~/Documents/reports/pdfgenius-directories-0101.md.
