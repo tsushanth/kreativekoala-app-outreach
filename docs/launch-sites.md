@@ -296,18 +296,18 @@ Suggested order (owner picks dates): Gaugemint first (new on PH, and a web dev/a
 ### Kit: Gaugemint (new launch)
 
 - **Name:** Gaugemint
-- **Tagline (54):** Simple web analytics without cookies or a cookie banner
+- **Tagline (55):** Simple web analytics without cookies or a cookie banner
 - **Link:** https://gaugemint.com
-- **Topics:** Analytics, Privacy, Developer Tools, SaaS
+- **Topics:** Analytics, Privacy, Developer Tools
 - **Pricing:** Free options (Free plan: 3,000 events a month, 1 site, no card)
-- **Description (≤260):** Traffic stats for small sites with a 2.7 KB script that sets no cookies and keeps no IP addresses. Visitors, pages, sources, countries and devices on one page, plus goals, funnels, a weekly email, read-only share links and an embeddable dashboard.
+- **Description (≤260, owner-approved 2027-01-02):** Traffic stats for small sites from a 2.7 KB script that sets no cookies and keeps no IP addresses. Visitors, pages, sources, countries and devices on one page, plus goals, funnels, weekly or monthly email reports, share links and an embeddable dashboard.
 - **First maker comment:**
   > Hi Product Hunt, I'm Sushanth, a solo developer. I built Gaugemint because I wanted to know whether anyone was reading my small sites without adding a cookie banner or a heavy analytics setup.
   >
   > It's one line in your `<head>`: a 2.7 KB script, served from gaugemint.com, that sets no cookies and keeps no IP addresses. The dashboard is a single page with visitors, pageviews, bounce rate, visit duration, top pages, sources, countries and devices. You can count sign-ups and clicks as goals, check funnels, get a weekly email, share a read-only link, and embed the dashboard in your own admin page. There are read-only API keys and a setup for agencies with several client sites.
   >
   > The Free plan covers 3,000 events a month for one site, no card needed. I'd really like to hear what's missing for your site.
-- **Gallery:** (1) https://gaugemint.com/site/og.png (1200×630); (2) a screenshot of the demo dashboard (https://gaugemint.com, "Try the demo"), still to be captured at 1270×760; (3) the install snippet / settings page, still to be captured. Thumbnail: the logo (`gap-products/plausible/public/site/favicon.svg`, export to 240×240 PNG).
+- **Gallery:** (1) og.png; (2) and (3) captures of https://gaugemint.com/demo, one showing the 'Demo data, generated' notice. Thumbnail: the logo (`gap-products/plausible/public/site/favicon.svg`, export to 240×240 PNG).
 
 ### Kit: ScribeAI (new launch)
 
