@@ -718,3 +718,40 @@ Getting-found work for TaskMaster Browser (Play title "TaskMaster: AI Browser Ag
 | SaaS AI Tools | account + marketing opt-in |
 | AI Finder, AI Tools Arena, Browse AI Tools | Cloudflare / "I am human" / access denied |
 | Launching Next | human math check (owner) |
+
+## VoxKey: free directories, no account (2027-01-01)
+
+Owner request 1 Jan (getting-found work on VoxKey, com.voxkey.ime). Same method as the ScribeAI/PDFGenius rounds: Mac headless Chromium (Playwright), plain public forms only, no accounts, payment, phone or captchas; honeypots left empty, newsletters unticked, upsells declined. Website URL = https://kreativekoala.llc/apps/voxkey/ (live). Copy checked against the live Play listing the same day: voice-typing accessibility tool, floating bubble next to the user's own keyboard (never called a keyboard), spoken punctuation, filler removal, "scratch that", email from spoken points, snippets, dictionary, writing styles per kind of app, rewrite/translate from the bubble menu, 27 dictation languages; free, no ads, optional paid VoxKey Cloud with free minutes. No offline or hands-free claims, no competitor names. Contact support@kreativekoala.llc, submitter "VoxKey Team", logo = Play icon (512 px).
+
+| Site | Status | URL | Notes |
+|---|---|---|---|
+| Insidr AI Tools | **received** ("RECEIVED. Thanks, we've got it. SUBMITTED. We'll review VoxKey ... We've sent a short email to support@kreativekoala.llc") | https://www.insidr.ai/submit-tools/ | AI Productivity Tools, Freemium. Sponsor options ignored |
+| Toolsground | **"Submission received!"** (48 h review) | https://toolsground.io/submit/free | Productivity, Freemium, tagline + long description, Play icon. $9.99 Tool of the Week declined |
+| All Top AI Tools / aitoolfor.org | **free queue #1907, live 2 Jul 2027** | status: https://directory-submit-seven.vercel.app/s/1c6657fd-13f9-42af-89eb-67d34828bf8c | category "AI transcription tool", free plan Yes. Honeypot "Company" empty. $49 declined |
+| Get Indie Apps | **live** ("Your app is live.") | https://getindieapps.com/app/voice-to-text-anywhere-voxkey | Play URL; site pulled name "Voice to Text Anywhere: VoxKey", icon, screenshots and description from Play; our tagline, Productivity. Private manage link is in ~/Documents/reports/voxkey-directories-0101.md (not here: public repo) |
+| TopRankedApps (Cool apps) | **live** ("It's live. This is your app's page.") | https://toprankedapps.com/cool-apps/1566-voxkey | Play URL, name VoxKey, 144-char blurb, Productivity & Notes, App, "I made this", long note = our description, shared by "VoxKey Team". Honeypot empty |
+| vona AI Tools Directory | **"Thanks for your submission!"** (reviewed before listing) | https://vonalab.com/en/ai-tools/submit | New tool, Audio & voice, Free with paid plans, description + data-protection note from the Play privacy text (free mode uses the phone's recognizer; Cloud optional and off by default; opt-in model improvement). Only the required consent ticked, newsletter unticked, honeypot empty |
+| AIMarketly | **in the queue** ("You're in the queue. We emailed you a confirmation. A human editor will review your tool within 48 hours"; POST /api/submissions 200, /submit/success) | https://www.aimarketly.com/submit | Productivity, Freemium, tags voice typing / dictation / speech to text / accessibility / Android, 3 pros, cons left empty. Featured upsell declined |
+
+### Checked and skipped (VoxKey)
+
+The captcha, Cloudflare and paid rows reuse what the ScribeAI, SecureVox and TaskMaster rounds found on these sites earlier the same day; they were not reopened for VoxKey.
+
+| Site | Reason |
+|---|---|
+| FutureTools, AI Valley, Cool Little App, AgentsIndex, AI Tools Insider, AIToolMall, Best AI Tools | captcha / Turnstile |
+| AndroidNewswire | captcha on submit (SecureVox round the same day) |
+| Forward Future | hidden bot check refused the headless browser (SecureVox round) |
+| FindUpApp, Captain Droid, Toolify, TAAFT, aitoolnet | Cloudflare challenge / 403 to the Mac (Toolify and TAAFT are also paid) |
+| Launching Next | "Quick Check" math question = human check. Owner item |
+| SaaSHub | asks agents to let the human press "Free". Owner item |
+| AlternativeTo | needs the signed-in account; VoxKey already submitted 2026-12-19 (still pending as of 2026-12-31) |
+| AppAgg | already has a VoxKey page (43863677, 2026-12-27 check) |
+| Product Hunt | already scheduled: "VoxKey for Android", Sat 9 Jan 2027 |
+| EasyWithAI, TopAI.tools, Toolsfine, AIapps, ToolJunction, Startup Spotlight, BestAIAgents, aitools.fyi, Futurepedia | paid |
+| Altern, AIToolsClub, OpenFuture, AIWizard, AI Agents Directory/Listing | sign-in required |
+| F-Droid, IzzyOnDroid, awesome-android/FOSS lists | open source only; VoxKey is closed source |
+| Slant | read-only (see the business-software section) |
+| G2, Capterra | business software; not relevant to a consumer Android app |
+
+Owner items and paste-ready copy: ~/Documents/reports/voxkey-directories-0101.md.
