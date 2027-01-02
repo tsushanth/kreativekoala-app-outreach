@@ -638,3 +638,29 @@ Owner request 29 Dec: "use phone UI and do pro near outreach for the new app pro
 | Launching Next | **filled, waiting on owner** (S22 Chrome tab) | https://www.launchingnext.com/submit/ | All fields from our copy, bootstrapped, $0 budget, contact hello@getpronear.com, newsletter unticked. Owner: type 5 in Quick Check, tap Submit Startup (free) |
 | SaaSHub | **URL filled, waiting on owner** (S22 Chrome tab; site bans agents) | https://www.saashub.com/services/submit | Owner: tap Continue and finish (categories + competitors) |
 | X + LinkedIn posts (owner-approved 29 Dec) | **not posted**: rechecked 2026-12-30 19:25 PT on the S22: x.com shows "Sign in", linkedin.com redirects to its login page, no X/LinkedIn app installed. Pixel 9 not checked (unreachable over adb: the Mac was off the home Wi-Fi) | | Texts in ~/Documents/reports/pronear-outreach-1229/social-approved.md; post from a signed-in device |
+
+## ScribeAI: free AI-tool directories, no account (Mac headless browser, 2027-01-01)
+
+Owner request 1 Jan ("do the same getting found work on scribeai"). Plain public forms only: no accounts, no payment, no captchas. Copy checked against scribeai.online (home, /contact, /use-cases/youtube-to-notes) the same day: free with daily limits; Pro adds podcasts, infographics, the meeting bot and higher daily limits; web + Android + Chrome extension for YouTube. Contact support@scribeai.online (from /contact), submitter "ScribeAI Team". Logo = the Play icon (512 px). Screenshots: scratchpad sa-dirs/after_*.png (temporary).
+
+| Site | Status | URL | Notes |
+|---|---|---|---|
+| Insidr AI Tools | **received** ("Thanks, we've got it ... We'll review ScribeAI"); Insidr says it emailed support@scribeai.online | https://www.insidr.ai/submit-tools/ | AI Productivity Tools, Freemium, short description + chat/mind map/export line. Sponsor options ignored |
+| Toolsground | **"Submission received!"** (decision within 48 hours) | https://toolsground.io/submit/free | Category Education, pricing "Freemium", tagline "AI notes, flashcards and quizzes from YouTube, lectures and PDFs", long description, Play icon URL. $9.99 Tool of the Week declined |
+| All Top AI Tools (aitoolfor.org, John Rush) | **free queue #1898, goes live 2 Jul 2027** (free listings wait 6 months) | status: https://directory-submit-seven.vercel.app/s/aa531195-f5c6-48c4-8ae2-db5351523809 | Category AI study tool, free plan Yes, paid-from blank. Honeypot "Company" field left empty. $49 skip-the-queue declined |
+
+### Checked and skipped (ScribeAI)
+
+| Site | Reason |
+|---|---|
+| FutureTools | Cloudflare Turnstile on the form (the VibeBuild attempt the same day ended on a newsletter pop-up with no confirmation) |
+| AI Valley | reCAPTCHA on the form (the VibeBuild attempt the same day ended in "There was an error trying to send your message") |
+| Launching Next | "Quick Check" math question = a human check; not answered by the agent. Owner can submit in a minute (free; the $99 upgrade is optional) |
+| Startup Dope | free queue (#1891, nofollow, ads and competitor links on the page) requires picking 3 third-party "Founder Recommends" products, plus heavy upsells ($39-$149). Skipped as low quality (the VibeBuild attempt shows no confirmation) |
+| EasyWithAI | submission costs $125 |
+| TopAI.tools, Toolsfine, AIapps, ToolJunction | paid only ($47 / $16 / $39 a year / $99) |
+| Startup Spotlight | paid, and unlocks only after visiting 5 other startups |
+| Altern, AIToolsClub, OpenFuture, AIWizard | need sign-in |
+| AI Tools Insider, AIToolMall, Best AI Tools | reCAPTCHA / Turnstile (AIToolMall also lists NSFW categories) |
+| AI Tools Directory (aitoolsdirectory.com) | still says AI-written descriptions are discarded (see the earlier skip) |
+| aitoolnet, topai.tools | Cloudflare challenge page |
